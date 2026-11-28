@@ -1,35 +1,35 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-11-21T20:32:43.030653+00:00",
+  "generated_at": "2026-11-28T21:31:51.959971+00:00",
   "source_url": "https://cpw.state.co.us/activities/fishing/fishing-awards-and-records/fish-stocking-report",
   "summary": {
-    "stocking_events": 9964,
-    "unique_atlas_ids": 14,
+    "stocking_events": 9969,
+    "unique_atlas_ids": 19,
     "matched_waters": 1193,
     "unmatched_events": 0,
-    "historical_events": 9964,
-    "new_historical_events": 3,
-    "latest_report_date": "2026-11-20",
-    "latest_report_events": 2,
-    "latest_report_unique_waters": 2,
+    "historical_events": 9969,
+    "new_historical_events": 5,
+    "latest_report_date": "2026-11-27",
+    "latest_report_events": 5,
+    "latest_report_unique_waters": 5,
     "waters_with_species": 372,
     "unique_species": 34,
-    "current_report_events": 16,
+    "current_report_events": 21,
     "archive_events": 9948,
-    "archive_events_matched": 8682,
-    "stocking_history_waters": 596,
-    "unmapped_stocking_waters": 99,
+    "archive_events_matched": 8703,
+    "stocking_history_waters": 595,
+    "unmapped_stocking_waters": 98,
     "archive_unique_atlas_ids": 522,
-    "archive_only_waters_added": 359,
+    "archive_only_waters_added": 354,
     "archive_unresolved_waters": 149,
-    "archive_unmatched_names": 278,
+    "archive_unmatched_names": 273,
     "archive_ambiguous_names": 0,
     "archive_earliest_date": "2014-04-22",
     "archive_latest_date": "2026-06-26",
-    "total_waters": 1292,
+    "total_waters": 1291,
     "atlas_catalog_only_waters": 697,
     "atlas_aliases_merged": 148,
-    "watercode_aliases_consolidated": 205,
+    "watercode_aliases_consolidated": 201,
     "atlas_private_records_excluded": 11,
     "atlas_records_held": 0
   },
@@ -638,8 +638,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70374",
       "stocking_name_aliases": [
-        "Sunset Lake",
-        "SUNSET LAKE"
+        "SUNSET LAKE",
+        "Sunset Lake"
       ]
     },
     {
@@ -1432,8 +1432,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "60261",
       "stocking_name_aliases": [
-        "THORNTON GRAVEL LAKE #3",
-        "Thornton Gravel Lake #3"
+        "Thornton Gravel Lake #3",
+        "THORNTON GRAVEL LAKE #3"
       ]
     },
     {
@@ -14884,8 +14884,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "82026",
       "stocking_name_aliases": [
-        "Beckwith Reservoir",
-        "BECKWITH RESERVOIR"
+        "BECKWITH RESERVOIR",
+        "Beckwith Reservoir"
       ]
     },
     {
@@ -15560,8 +15560,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52427",
       "stocking_name_aliases": [
-        "Berkeley Lake",
-        "BERKELEY LAKE"
+        "BERKELEY LAKE",
+        "Berkeley Lake"
       ]
     },
     {
@@ -15771,8 +15771,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70431",
       "stocking_name_aliases": [
-        "BERRY CREEK POND",
-        "Berry Creek Pond"
+        "Berry Creek Pond",
+        "BERRY CREEK POND"
       ]
     },
     {
@@ -23513,8 +23513,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "65676",
       "stocking_name_aliases": [
-        "Camp Hale pond",
-        "CAMP HALE POND"
+        "CAMP HALE POND",
+        "Camp Hale pond"
       ]
     },
     {
@@ -23921,11 +23921,18 @@
     {
       "key": "atlas-77",
       "atlas_id": 77,
-      "name": "CARTER LAKE",
-      "normalized_name": "carter lake",
+      "name": "Carter Reservoir",
+      "normalized_name": "carter reservoir",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=77",
-      "latest_report_date": "2025-10-24",
+      "latest_report_date": "2026-11-27",
       "stocking_dates": [
+        "2026-11-27",
+        "2026-05-08",
+        "2026-04-10",
+        "2026-04-03",
+        "2026-03-20",
+        "2026-03-13",
+        "2026-03-05",
         "2025-10-24",
         "2025-10-17",
         "2024-10-11",
@@ -23968,7 +23975,105 @@
         "2016-10-18",
         "2015-04-28"
       ],
+      "current_event_count": 1,
+      "historical_event_count": 48,
+      "match_method": "atlas-id",
+      "match_score": 1.0,
+      "species": [
+        "Bass: Largemouth",
+        "Perch: Walleye",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Cutbow",
+        "Trout: Lake",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat",
+        "Trout: Splake"
+      ],
+      "species_status": "available",
+      "species_source_layer": 2,
+      "atlas_species_metadata": {
+        "fields_examined": [],
+        "detail_urls": [
+          "https://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=77"
+        ],
+        "errors": []
+      },
+      "lat": 40.335246675436395,
+      "lng": -105.21787164973037,
+      "watercode": "54255",
+      "atlas_name": "Carter Lake",
+      "alternate_name": "Carter Lake",
+      "property_name": "Carter Lake",
+      "county": "Larimer",
+      "location_type": "Water Body",
+      "elevation_ft": 5762,
+      "boating": "Motor boats",
+      "access_ease": "Easy",
+      "fishing_pressure": "Medium",
+      "family_friendly": "Yes",
+      "rustic": "No",
+      "ice_fishing": "No",
+      "accessible_pier": "No",
+      "stocked_description": "Catchable trout, Sub-catchables and Warmwater",
+      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/CarterLake.pdf",
+      "driving_url": "https://www.google.com/maps/dir//40.3352,-105.2179",
+      "property_url": "https://www.larimer.org/naturalresources/parks/carter-lake",
+      "gold_medal": false,
+      "special_opportunity": null,
+      "atlas_layer": 59,
+      "atlas_data_source": "network",
+      "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-77-2026-11-27",
+          "stocking_date": "2026-11-27",
+          "water_name": "Carter Reservoir",
+          "source_kind": "current-report"
+        },
+        {
+          "event_id": "56db966a6daa822902d91295",
+          "stocking_date": "2026-05-08",
+          "region": "northeast",
+          "water_name": "Carter Reservoir",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "e66917630a28e831ccd633fd",
+          "stocking_date": "2026-04-10",
+          "region": "northeast",
+          "water_name": "Carter Reservoir",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "46353aee56dc7ca37d7d6313",
+          "stocking_date": "2026-04-03",
+          "region": "northeast",
+          "water_name": "Carter Reservoir",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "39b76f0afd8d51a6efa44d3f",
+          "stocking_date": "2026-03-20",
+          "region": "northeast",
+          "water_name": "Carter Reservoir",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "84f71eb856fa986959d2bf8e",
+          "stocking_date": "2026-03-13",
+          "region": "northeast",
+          "water_name": "Carter Reservoir",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "a279bbc9d6876b67e8ebc0d3",
+          "stocking_date": "2026-03-05",
+          "region": "northeast",
+          "water_name": "Carter Reservoir",
+          "source_kind": "archive"
+        },
         {
           "event_id": "61ee60cf61c0852dabbedd7b",
           "stocking_date": "2025-10-24",
@@ -24257,131 +24362,11 @@
           "source_kind": "archive"
         }
       ],
-      "current_event_count": 0,
-      "historical_event_count": 41,
-      "archive_event_count": 41,
+      "archive_event_count": 47,
       "archive_first_date": "2015-04-28",
-      "archive_last_date": "2025-10-24",
-      "species": [
-        "Bass: Largemouth",
-        "Perch: Walleye",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
-        "Trout: Cutbow",
-        "Trout: Lake",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat",
-        "Trout: Splake"
-      ],
-      "species_status": "available",
-      "atlas_species_metadata": {
-        "note": "Species enrichment is deferred until the water appears in a current report."
-      },
-      "canonical_name": "Carter Lake",
-      "lat": 40.335246675436395,
-      "lng": -105.21787164973037,
-      "watercode": "54255",
-      "atlas_name": "Carter Lake",
-      "alternate_name": "Carter Lake",
-      "property_name": "Carter Lake",
-      "county": "Larimer",
-      "location_type": "Water Body",
-      "elevation_ft": 5762,
-      "boating": "Motor boats",
-      "access_ease": "Easy",
-      "fishing_pressure": "Medium",
-      "family_friendly": "Yes",
-      "rustic": "No",
-      "ice_fishing": "No",
-      "accessible_pier": "No",
-      "stocked_description": "Catchable trout, Sub-catchables and Warmwater",
-      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/CarterLake.pdf",
-      "driving_url": "https://www.google.com/maps/dir//40.3352,-105.2179",
-      "property_url": "https://www.larimer.org/naturalresources/parks/carter-lake",
-      "gold_medal": false,
-      "special_opportunity": null,
-      "atlas_layer": 59,
-      "atlas_data_source": "network",
-      "atlas_errors": [],
-      "match_method": "atlas-id",
-      "match_score": 1.0,
+      "archive_last_date": "2026-05-08",
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54255"
-    },
-    {
-      "key": "unmapped-7f6d28c104af",
-      "atlas_id": null,
-      "name": "Carter Reservoir",
-      "canonical_name": "Carter Reservoir",
-      "normalized_name": "carter reservoir",
-      "atlas_url": null,
-      "latest_report_date": "2026-05-08",
-      "stocking_dates": [
-        "2026-05-08",
-        "2026-04-10",
-        "2026-04-03",
-        "2026-03-20",
-        "2026-03-13",
-        "2026-03-05"
-      ],
-      "stocking_events": [
-        {
-          "event_id": "56db966a6daa822902d91295",
-          "stocking_date": "2026-05-08",
-          "region": "northeast",
-          "water_name": "Carter Reservoir",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "e66917630a28e831ccd633fd",
-          "stocking_date": "2026-04-10",
-          "region": "northeast",
-          "water_name": "Carter Reservoir",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "46353aee56dc7ca37d7d6313",
-          "stocking_date": "2026-04-03",
-          "region": "northeast",
-          "water_name": "Carter Reservoir",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "39b76f0afd8d51a6efa44d3f",
-          "stocking_date": "2026-03-20",
-          "region": "northeast",
-          "water_name": "Carter Reservoir",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "84f71eb856fa986959d2bf8e",
-          "stocking_date": "2026-03-13",
-          "region": "northeast",
-          "water_name": "Carter Reservoir",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "a279bbc9d6876b67e8ebc0d3",
-          "stocking_date": "2026-03-05",
-          "region": "northeast",
-          "water_name": "Carter Reservoir",
-          "source_kind": "archive"
-        }
-      ],
-      "current_event_count": 0,
-      "historical_event_count": 6,
-      "archive_event_count": 6,
-      "archive_first_date": "2026-03-05",
-      "archive_last_date": "2026-05-08",
-      "species": [],
-      "county": null,
-      "lat": null,
-      "lng": null,
-      "stocking_status": "location-not-matched",
-      "match_method": "unmatched-name",
-      "location_warning": "These official stocking events are included, but this water has not yet been matched to a unique Fishing Atlas location.",
-      "species_status": "missing-watercode"
     },
     {
       "key": "atlas-18",
@@ -25928,8 +25913,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52925",
       "stocking_name_aliases": [
-        "CENTENNIAL LAKE",
-        "Centennial Lake"
+        "Centennial Lake",
+        "CENTENNIAL LAKE"
       ]
     },
     {
@@ -26968,8 +26953,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54281",
       "stocking_name_aliases": [
-        "CHAMBERS LAKE",
-        "Chambers Lake"
+        "Chambers Lake",
+        "CHAMBERS LAKE"
       ]
     },
     {
@@ -28308,8 +28293,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52580",
       "stocking_name_aliases": [
-        "CHERRY CREEK RESERVOIR",
-        "Cherry Creek Reservoir"
+        "Cherry Creek Reservoir",
+        "CHERRY CREEK RESERVOIR"
       ]
     },
     {
@@ -32913,8 +32898,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "97736",
       "stocking_name_aliases": [
-        "CONFLUENCE LAKE",
-        "Confluence Lake"
+        "Confluence Lake",
+        "CONFLUENCE LAKE"
       ]
     },
     {
@@ -35474,8 +35459,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54508",
       "stocking_name_aliases": [
-        "Cowdrey Lake",
-        "COWDREY LAKE"
+        "COWDREY LAKE",
+        "Cowdrey Lake"
       ]
     },
     {
@@ -42065,8 +42050,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54673",
       "stocking_name_aliases": [
-        "DOWDY LAKE",
-        "Dowdy Lake"
+        "Dowdy Lake",
+        "DOWDY LAKE"
       ]
     },
     {
@@ -46592,8 +46577,8 @@
       "species_watercode": "54825",
       "stocking_name_aliases": [
         "Evergreen Lake",
-        "Evergreen Reservoir",
-        "EVERGREEN RESERVOIR"
+        "EVERGREEN RESERVOIR",
+        "Evergreen Reservoir"
       ]
     },
     {
@@ -47228,8 +47213,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81531",
       "stocking_name_aliases": [
-        "FAIRPLAY KIDS POND",
-        "Fairplay Kids Pond"
+        "Fairplay Kids Pond",
+        "FAIRPLAY KIDS POND"
       ]
     },
     {
@@ -50256,8 +50241,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79853",
       "stocking_name_aliases": [
-        "FRANTZ LAKE",
-        "Frantz Lake"
+        "Frantz Lake",
+        "FRANTZ LAKE"
       ]
     },
     {
@@ -51077,8 +51062,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "65887",
       "stocking_name_aliases": [
-        "Fruita Red Rocks Lake",
-        "FRUITA RED ROCKS LAKE"
+        "FRUITA RED ROCKS LAKE",
+        "Fruita Red Rocks Lake"
       ]
     },
     {
@@ -51401,8 +51386,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "66731",
       "stocking_name_aliases": [
-        "FRUITA RESERVOIR #3",
-        "Fruita Reservoir #3"
+        "Fruita Reservoir #3",
+        "FRUITA RESERVOIR #3"
       ]
     },
     {
@@ -52436,8 +52421,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "56970",
       "stocking_name_aliases": [
-        "Georgetown Lake",
-        "GEORGETOWN LAKE"
+        "GEORGETOWN LAKE",
+        "Georgetown Lake"
       ]
     },
     {
@@ -53604,8 +53589,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "72582",
       "stocking_name_aliases": [
-        "GRANBY CITY POND",
-        "Granby City pond"
+        "Granby City pond",
+        "GRANBY CITY POND"
       ]
     },
     {
@@ -56574,8 +56559,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "67151",
       "stocking_name_aliases": [
-        "Hahns Peak Lake",
-        "HAHNS PEAK LAKE"
+        "HAHNS PEAK LAKE",
+        "Hahns Peak Lake"
       ]
     },
     {
@@ -58203,8 +58188,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "90364",
       "stocking_name_aliases": [
-        "HAVILAND LAKE",
-        "Haviland Lake"
+        "Haviland Lake",
+        "HAVILAND LAKE"
       ]
     },
     {
@@ -59309,8 +59294,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "61298",
       "stocking_name_aliases": [
-        "Hine Lake",
-        "HINE LAKE"
+        "HINE LAKE",
+        "Hine Lake"
       ]
     },
     {
@@ -61403,8 +61388,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "74283",
       "stocking_name_aliases": [
-        "Hudson Town Pond",
-        "HUDSON TOWN POND"
+        "HUDSON TOWN POND",
+        "Hudson Town Pond"
       ]
     },
     {
@@ -64248,8 +64233,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "90720",
       "stocking_name_aliases": [
-        "Jackson Gulch Reservoir",
-        "JACKSON GULCH RESERVOIR"
+        "JACKSON GULCH RESERVOIR",
+        "Jackson Gulch Reservoir"
       ]
     },
     {
@@ -65232,8 +65217,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79815",
       "stocking_name_aliases": [
-        "Jefferson Lake",
-        "JEFFERSON LAKE"
+        "JEFFERSON LAKE",
+        "Jefferson Lake"
       ]
     },
     {
@@ -67217,8 +67202,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "60171",
       "stocking_name_aliases": [
-        "KETNER LAKE",
-        "Ketner Lake"
+        "Ketner Lake",
+        "KETNER LAKE"
       ]
     },
     {
@@ -67585,8 +67570,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79550",
       "stocking_name_aliases": [
-        "Kinney Lake",
-        "KINNEY LAKE"
+        "KINNEY LAKE",
+        "Kinney Lake"
       ]
     },
     {
@@ -67797,8 +67782,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "90807",
       "stocking_name_aliases": [
-        "Kiser Slough Reservoir",
-        "KISER SLOUGH RESERVOIR"
+        "KISER SLOUGH RESERVOIR",
+        "Kiser Slough Reservoir"
       ]
     },
     {
@@ -68945,8 +68930,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81555",
       "stocking_name_aliases": [
-        "La Junta Kids Pond",
-        "LA JUNTA KIDS POND"
+        "LA JUNTA KIDS POND",
+        "La Junta Kids Pond"
       ]
     },
     {
@@ -69735,8 +69720,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54801",
       "stocking_name_aliases": [
-        "ESTES LAKE",
-        "Estes Lake"
+        "Estes Lake",
+        "ESTES LAKE"
       ]
     },
     {
@@ -71671,8 +71656,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81579",
       "stocking_name_aliases": [
-        "LAS ANIMAS POND",
-        "Las Animas Pond"
+        "Las Animas Pond",
+        "LAS ANIMAS POND"
       ]
     },
     {
@@ -74235,8 +74220,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "91075",
       "stocking_name_aliases": [
-        "LOST LAKE SLOUGH",
-        "Lost Lake Slough"
+        "Lost Lake Slough",
+        "LOST LAKE SLOUGH"
       ]
     },
     {
@@ -74439,8 +74424,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "68076",
       "stocking_name_aliases": [
-        "Lost Man Reservoir",
-        "LOST MAN RESERVOIR"
+        "LOST MAN RESERVOIR",
+        "Lost Man Reservoir"
       ]
     },
     {
@@ -77060,8 +77045,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79841",
       "stocking_name_aliases": [
-        "Martin Lake",
-        "MARTIN LAKE"
+        "MARTIN LAKE",
+        "Martin Lake"
       ]
     },
     {
@@ -77954,8 +77939,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "68406",
       "stocking_name_aliases": [
-        "Mckee Lake",
-        "McKEE LAKE"
+        "McKEE LAKE",
+        "Mckee Lake"
       ]
     },
     {
@@ -78274,8 +78259,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "94273",
       "stocking_name_aliases": [
-        "McPhee Reservoir",
-        "McPHEE RESERVOIR"
+        "McPHEE RESERVOIR",
+        "McPhee Reservoir"
       ]
     },
     {
@@ -82697,11 +82682,12 @@
     {
       "key": "atlas-163",
       "atlas_id": 163,
-      "name": "MONUMENT LAKE",
+      "name": "Monument Lake",
       "normalized_name": "monument lake",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=163",
-      "latest_report_date": "2026-06-19",
+      "latest_report_date": "2026-11-27",
       "stocking_dates": [
+        "2026-11-27",
         "2026-06-19",
         "2026-06-12",
         "2026-06-05",
@@ -82752,7 +82738,60 @@
         "2015-04-21",
         "2015-01-26"
       ],
+      "current_event_count": 1,
+      "historical_event_count": 50,
+      "match_method": "atlas-id",
+      "match_score": 1.0,
+      "species": [
+        "Bass: Largemouth",
+        "Catfish: Channel",
+        "Perch: Yellow",
+        "Pike: Northern",
+        "Sunfish: Bluegill",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
+      ],
+      "species_status": "available",
+      "species_source_layer": 2,
+      "atlas_species_metadata": {
+        "fields_examined": [],
+        "detail_urls": [
+          "https://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=163"
+        ],
+        "errors": []
+      },
+      "lat": 39.089794370325535,
+      "lng": -104.88066308425364,
+      "watercode": "79601",
+      "atlas_name": "Monument Lake",
+      "alternate_name": "Monument Lake",
+      "property_name": "Town of Monument",
+      "county": "El Paso",
+      "location_type": "Water Body",
+      "elevation_ft": 6944,
+      "boating": "Electric",
+      "access_ease": "Easy",
+      "fishing_pressure": "High",
+      "family_friendly": "Yes",
+      "rustic": "No",
+      "ice_fishing": "Yes",
+      "accessible_pier": "Yes",
+      "stocked_description": "Catchable trout and Warmwater",
+      "survey_url": "https://www.google.com/search?q=\"fishing report\"+Monument Lake+\"El Paso County\"+Colorado",
+      "driving_url": "https://www.google.com/maps/dir//39.0898,-104.8807",
+      "property_url": "https://www.townofmonument.org/211/Parks",
+      "gold_medal": false,
+      "special_opportunity": null,
+      "atlas_layer": 59,
+      "atlas_data_source": "network",
+      "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-163-2026-11-27",
+          "stocking_date": "2026-11-27",
+          "water_name": "Monument Lake",
+          "source_kind": "current-report"
+        },
         {
           "event_id": "b46e71386ef2da56c7a6016b",
           "stocking_date": "2026-06-19",
@@ -83097,58 +83136,11 @@
           "source_kind": "archive"
         }
       ],
-      "current_event_count": 0,
-      "historical_event_count": 49,
       "archive_event_count": 49,
       "archive_first_date": "2015-01-26",
       "archive_last_date": "2026-06-19",
-      "species": [
-        "Bass: Largemouth",
-        "Catfish: Channel",
-        "Perch: Yellow",
-        "Pike: Northern",
-        "Sunfish: Bluegill",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
-      ],
-      "species_status": "available",
-      "atlas_species_metadata": {
-        "note": "Species enrichment is deferred until the water appears in a current report."
-      },
-      "canonical_name": "Monument Lake",
-      "lat": 39.089794370325535,
-      "lng": -104.88066308425364,
-      "watercode": "79601",
-      "atlas_name": "Monument Lake",
-      "alternate_name": "Monument Lake",
-      "property_name": "Town of Monument",
-      "county": "El Paso",
-      "location_type": "Water Body",
-      "elevation_ft": 6944,
-      "boating": "Electric",
-      "access_ease": "Easy",
-      "fishing_pressure": "High",
-      "family_friendly": "Yes",
-      "rustic": "No",
-      "ice_fishing": "Yes",
-      "accessible_pier": "Yes",
-      "stocked_description": "Catchable trout and Warmwater",
-      "survey_url": "https://www.google.com/search?q=\"fishing report\"+Monument Lake+\"El Paso County\"+Colorado",
-      "driving_url": "https://www.google.com/maps/dir//39.0898,-104.8807",
-      "property_url": "https://www.townofmonument.org/211/Parks",
-      "gold_medal": false,
-      "special_opportunity": null,
-      "atlas_layer": 59,
-      "atlas_data_source": "network",
-      "atlas_errors": [],
-      "match_method": "atlas-id",
-      "match_score": 1.0,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
-      "species_watercode": "79601",
-      "stocking_name_aliases": [
-        "Monument Lake",
-        "MONUMENT LAKE"
-      ]
+      "species_watercode": "79601"
     },
     {
       "key": "atlas-415",
@@ -83601,8 +83593,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79865",
       "stocking_name_aliases": [
-        "Monument Reservoir",
-        "MONUMENT RESERVOIR"
+        "MONUMENT RESERVOIR",
+        "Monument Reservoir"
       ]
     },
     {
@@ -86451,8 +86443,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79889",
       "stocking_name_aliases": [
-        "NORTH LAKE",
-        "North Lake"
+        "North Lake",
+        "NORTH LAKE"
       ]
     },
     {
@@ -87858,8 +87850,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "72657",
       "stocking_name_aliases": [
-        "Nottingham Lake",
-        "NOTTINGHAM LAKE"
+        "NOTTINGHAM LAKE",
+        "Nottingham Lake"
       ]
     },
     {
@@ -90077,8 +90069,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "96986",
       "stocking_name_aliases": [
-        "PAC-MAN LAKE",
-        "Pac-Man Lake"
+        "Pac-Man Lake",
+        "PAC-MAN LAKE"
       ]
     },
     {
@@ -90404,11 +90396,12 @@
     {
       "key": "atlas-153",
       "atlas_id": 153,
-      "name": "PALMER LAKE",
+      "name": "Palmer Lake",
       "normalized_name": "palmer lake",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=153",
-      "latest_report_date": "2026-06-19",
+      "latest_report_date": "2026-11-27",
       "stocking_dates": [
+        "2026-11-27",
         "2026-06-19",
         "2026-06-05",
         "2026-05-15",
@@ -90451,7 +90444,55 @@
         "2016-04-05",
         "2015-09-08"
       ],
+      "current_event_count": 1,
+      "historical_event_count": 42,
+      "match_method": "atlas-id",
+      "match_score": 1.0,
+      "species": [
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
+      ],
+      "species_status": "available",
+      "species_source_layer": 2,
+      "atlas_species_metadata": {
+        "fields_examined": [],
+        "detail_urls": [
+          "https://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=153"
+        ],
+        "errors": []
+      },
+      "lat": 39.12244400502275,
+      "lng": -104.91240721257131,
+      "watercode": "79651",
+      "atlas_name": "Palmer Lake",
+      "alternate_name": "Palmer Lake",
+      "property_name": "Palmer Lake Recreation Area",
+      "county": "El Paso",
+      "location_type": "Water Body",
+      "elevation_ft": 7232,
+      "boating": "Unsure",
+      "access_ease": "Easy",
+      "fishing_pressure": "High",
+      "family_friendly": "Yes",
+      "rustic": "No",
+      "ice_fishing": "Yes",
+      "accessible_pier": "No",
+      "stocked_description": "Catchable trout and Sub-catchables",
+      "survey_url": "https://www.google.com/search?q=\"fishing report\"+Palmer Lake+\"El Paso County\"+Colorado",
+      "driving_url": "https://www.google.com/maps/dir//39.1224,-104.9124",
+      "property_url": "https://communityservices.elpasoco.com/parks-and-recreation/palmer-lake-recreation-area/",
+      "gold_medal": false,
+      "special_opportunity": null,
+      "atlas_layer": 59,
+      "atlas_data_source": "network",
+      "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-153-2026-11-27",
+          "stocking_date": "2026-11-27",
+          "water_name": "Palmer Lake",
+          "source_kind": "current-report"
+        },
         {
           "event_id": "59ad894ceb59e59c44da6825",
           "stocking_date": "2026-06-19",
@@ -90740,53 +90781,11 @@
           "source_kind": "archive"
         }
       ],
-      "current_event_count": 0,
-      "historical_event_count": 41,
       "archive_event_count": 41,
       "archive_first_date": "2015-09-08",
       "archive_last_date": "2026-06-19",
-      "species": [
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
-      ],
-      "species_status": "available",
-      "atlas_species_metadata": {
-        "note": "Species enrichment is deferred until the water appears in a current report."
-      },
-      "canonical_name": "Palmer Lake",
-      "lat": 39.12244400502275,
-      "lng": -104.91240721257131,
-      "watercode": "79651",
-      "atlas_name": "Palmer Lake",
-      "alternate_name": "Palmer Lake",
-      "property_name": "Palmer Lake Recreation Area",
-      "county": "El Paso",
-      "location_type": "Water Body",
-      "elevation_ft": 7232,
-      "boating": "Unsure",
-      "access_ease": "Easy",
-      "fishing_pressure": "High",
-      "family_friendly": "Yes",
-      "rustic": "No",
-      "ice_fishing": "Yes",
-      "accessible_pier": "No",
-      "stocked_description": "Catchable trout and Sub-catchables",
-      "survey_url": "https://www.google.com/search?q=\"fishing report\"+Palmer Lake+\"El Paso County\"+Colorado",
-      "driving_url": "https://www.google.com/maps/dir//39.1224,-104.9124",
-      "property_url": "https://communityservices.elpasoco.com/parks-and-recreation/palmer-lake-recreation-area/",
-      "gold_medal": false,
-      "special_opportunity": null,
-      "atlas_layer": 59,
-      "atlas_data_source": "network",
-      "atlas_errors": [],
-      "match_method": "atlas-id",
-      "match_score": 1.0,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
-      "species_watercode": "79651",
-      "stocking_name_aliases": [
-        "PALMER LAKE",
-        "Palmer Lake"
-      ]
+      "species_watercode": "79651"
     },
     {
       "key": "unmapped-fd93c05dc1cb",
@@ -91992,8 +91991,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "91671",
       "stocking_name_aliases": [
-        "PASTORIUS RESERVOIR",
-        "Pastorius Reservoir"
+        "Pastorius Reservoir",
+        "PASTORIUS RESERVOIR"
       ]
     },
     {
@@ -92634,8 +92633,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "94025",
       "stocking_name_aliases": [
-        "PERICLES POND",
-        "Pericles Pond"
+        "Pericles Pond",
+        "PERICLES POND"
       ]
     },
     {
@@ -92857,11 +92856,12 @@
     {
       "key": "atlas-637",
       "atlas_id": 637,
-      "name": "PIKE VIEW RESERVOIR",
+      "name": "Pike View Reservoir",
       "normalized_name": "pike view reservoir",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=637",
-      "latest_report_date": "2026-06-12",
+      "latest_report_date": "2026-11-27",
       "stocking_dates": [
+        "2026-11-27",
         "2026-06-12",
         "2026-03-27",
         "2026-02-26",
@@ -92900,7 +92900,58 @@
         "2015-09-22",
         "2015-04-21"
       ],
+      "current_event_count": 1,
+      "historical_event_count": 38,
+      "match_method": "atlas-id",
+      "match_score": 1.0,
+      "species": [
+        "Bass: Largemouth",
+        "Catfish: Channel",
+        "Perch: Saugeye",
+        "Sunfish: Bluegill",
+        "Trout: Rainbow"
+      ],
+      "species_status": "available",
+      "species_source_layer": 2,
+      "atlas_species_metadata": {
+        "fields_examined": [],
+        "detail_urls": [
+          "https://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=637"
+        ],
+        "errors": []
+      },
+      "lat": 38.89593772214933,
+      "lng": -104.82293714197516,
+      "watercode": "79663",
+      "atlas_name": "Pike View Reservoir",
+      "alternate_name": "Pikeview Reservoir",
+      "property_name": "Pikeview Reservoir #1",
+      "county": "El Paso",
+      "location_type": "Water Body",
+      "elevation_ft": 6173,
+      "boating": "None",
+      "access_ease": "Easy",
+      "fishing_pressure": "High",
+      "family_friendly": "Yes",
+      "rustic": "No",
+      "ice_fishing": "No",
+      "accessible_pier": "Yes",
+      "stocked_description": "Catchable trout and Warmwater",
+      "survey_url": "https://www.google.com/search?q=\"fishing report\"+Pikeview Reservoir+\"El Paso County\"+Colorado",
+      "driving_url": "https://www.google.com/maps/dir//38.8959,-104.8229",
+      "property_url": "https://www.csu.org/Pages/Reservoirs.aspx",
+      "gold_medal": false,
+      "special_opportunity": null,
+      "atlas_layer": 59,
+      "atlas_data_source": "network",
+      "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-637-2026-11-27",
+          "stocking_date": "2026-11-27",
+          "water_name": "Pike View Reservoir",
+          "source_kind": "current-report"
+        },
         {
           "event_id": "a94a5ae16d106ac42dc5f664",
           "stocking_date": "2026-06-12",
@@ -93161,56 +93212,11 @@
           "source_kind": "archive"
         }
       ],
-      "current_event_count": 0,
-      "historical_event_count": 37,
       "archive_event_count": 37,
       "archive_first_date": "2015-04-21",
       "archive_last_date": "2026-06-12",
-      "species": [
-        "Bass: Largemouth",
-        "Catfish: Channel",
-        "Perch: Saugeye",
-        "Sunfish: Bluegill",
-        "Trout: Rainbow"
-      ],
-      "species_status": "available",
-      "atlas_species_metadata": {
-        "note": "Species enrichment is deferred until the water appears in a current report."
-      },
-      "canonical_name": "Pike View Reservoir",
-      "lat": 38.89593772214933,
-      "lng": -104.82293714197516,
-      "watercode": "79663",
-      "atlas_name": "Pike View Reservoir",
-      "alternate_name": "Pikeview Reservoir",
-      "property_name": "Pikeview Reservoir #1",
-      "county": "El Paso",
-      "location_type": "Water Body",
-      "elevation_ft": 6173,
-      "boating": "None",
-      "access_ease": "Easy",
-      "fishing_pressure": "High",
-      "family_friendly": "Yes",
-      "rustic": "No",
-      "ice_fishing": "No",
-      "accessible_pier": "Yes",
-      "stocked_description": "Catchable trout and Warmwater",
-      "survey_url": "https://www.google.com/search?q=\"fishing report\"+Pikeview Reservoir+\"El Paso County\"+Colorado",
-      "driving_url": "https://www.google.com/maps/dir//38.8959,-104.8229",
-      "property_url": "https://www.csu.org/Pages/Reservoirs.aspx",
-      "gold_medal": false,
-      "special_opportunity": null,
-      "atlas_layer": 59,
-      "atlas_data_source": "network",
-      "atlas_errors": [],
-      "match_method": "atlas-id",
-      "match_score": 1.0,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
-      "species_watercode": "79663",
-      "stocking_name_aliases": [
-        "PIKE VIEW RESERVOIR",
-        "Pike View Reservoir"
-      ]
+      "species_watercode": "79663"
     },
     {
       "key": "atlas-watercode-14643",
@@ -95717,8 +95723,8 @@
       "boating": "Motor boats",
       "stocked_description": "No",
       "stocking_name_aliases": [
-        "Pothole Lake #2 (Upper)",
-        "Pothole Lake #2 (upper)"
+        "Pothole Lake #2 (upper)",
+        "Pothole Lake #2 (Upper)"
       ]
     },
     {
@@ -96095,11 +96101,12 @@
     {
       "key": "atlas-638",
       "atlas_id": 638,
-      "name": "PROSPECT LAKE",
+      "name": "Prospect Lake",
       "normalized_name": "prospect lake",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=638",
-      "latest_report_date": "2026-06-12",
+      "latest_report_date": "2026-11-27",
       "stocking_dates": [
+        "2026-11-27",
         "2026-06-12",
         "2026-05-29",
         "2026-04-10",
@@ -96150,7 +96157,64 @@
         "2015-05-26",
         "2015-04-21"
       ],
+      "current_event_count": 1,
+      "historical_event_count": 50,
+      "match_method": "atlas-id",
+      "match_score": 1.0,
+      "species": [
+        "Bass: Wiper",
+        "Carp: Common",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Perch: Saugeye",
+        "Perch: Walleye",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
+      ],
+      "species_status": "available",
+      "species_source_layer": 2,
+      "atlas_species_metadata": {
+        "fields_examined": [],
+        "detail_urls": [
+          "https://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=638"
+        ],
+        "errors": []
+      },
+      "lat": 38.82520382596067,
+      "lng": -104.79889556685723,
+      "watercode": "79675",
+      "atlas_name": "Prospect Lake",
+      "alternate_name": "Prospect Lake",
+      "property_name": "Memorial Park",
+      "county": "El Paso",
+      "location_type": "Water Body",
+      "elevation_ft": 6078,
+      "boating": "Motor boats",
+      "access_ease": "Easy",
+      "fishing_pressure": "High",
+      "family_friendly": "Yes",
+      "rustic": "No",
+      "ice_fishing": "No",
+      "accessible_pier": "Yes",
+      "stocked_description": "Catchable trout and Warmwater",
+      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/ProspectLake.pdf",
+      "driving_url": "https://www.google.com/maps/dir//38.8252,-104.7989",
+      "property_url": "https://coloradosprings.gov/parks/page/memorial-park?mlid=10566",
+      "gold_medal": false,
+      "special_opportunity": null,
+      "atlas_layer": 59,
+      "atlas_data_source": "network",
+      "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-638-2026-11-27",
+          "stocking_date": "2026-11-27",
+          "water_name": "Prospect Lake",
+          "source_kind": "current-report"
+        },
         {
           "event_id": "94397a7fe3cd31cf3d2a6d0b",
           "stocking_date": "2026-06-12",
@@ -96495,62 +96559,11 @@
           "source_kind": "archive"
         }
       ],
-      "current_event_count": 0,
-      "historical_event_count": 49,
       "archive_event_count": 49,
       "archive_first_date": "2015-04-21",
       "archive_last_date": "2026-06-12",
-      "species": [
-        "Bass: Wiper",
-        "Carp: Common",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Perch: Saugeye",
-        "Perch: Walleye",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
-      ],
-      "species_status": "available",
-      "atlas_species_metadata": {
-        "note": "Species enrichment is deferred until the water appears in a current report."
-      },
-      "canonical_name": "Prospect Lake",
-      "lat": 38.82520382596067,
-      "lng": -104.79889556685723,
-      "watercode": "79675",
-      "atlas_name": "Prospect Lake",
-      "alternate_name": "Prospect Lake",
-      "property_name": "Memorial Park",
-      "county": "El Paso",
-      "location_type": "Water Body",
-      "elevation_ft": 6078,
-      "boating": "Motor boats",
-      "access_ease": "Easy",
-      "fishing_pressure": "High",
-      "family_friendly": "Yes",
-      "rustic": "No",
-      "ice_fishing": "No",
-      "accessible_pier": "Yes",
-      "stocked_description": "Catchable trout and Warmwater",
-      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/ProspectLake.pdf",
-      "driving_url": "https://www.google.com/maps/dir//38.8252,-104.7989",
-      "property_url": "https://coloradosprings.gov/parks/page/memorial-park?mlid=10566",
-      "gold_medal": false,
-      "special_opportunity": null,
-      "atlas_layer": 59,
-      "atlas_data_source": "network",
-      "atlas_errors": [],
-      "match_method": "atlas-id",
-      "match_score": 1.0,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
-      "species_watercode": "79675",
-      "stocking_name_aliases": [
-        "Prospect Lake",
-        "PROSPECT LAKE"
-      ]
+      "species_watercode": "79675"
     },
     {
       "key": "unmapped-8774a334e673",
@@ -97077,8 +97090,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81606",
       "stocking_name_aliases": [
-        "PUEBLO CITY PARK LAKE",
-        "Pueblo City Park Lake"
+        "Pueblo City Park Lake",
+        "PUEBLO CITY PARK LAKE"
       ]
     },
     {
@@ -98351,8 +98364,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "57198",
       "stocking_name_aliases": [
-        "QUINCY RESERVOIR",
-        "Quincy Reservoir"
+        "Quincy Reservoir",
+        "QUINCY RESERVOIR"
       ]
     },
     {
@@ -99383,8 +99396,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79942",
       "stocking_name_aliases": [
-        "Rampart Reservoir",
-        "RAMPART RESERVOIR"
+        "RAMPART RESERVOIR",
+        "Rampart Reservoir"
       ]
     },
     {
@@ -108773,8 +108786,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "42919",
       "stocking_name_aliases": [
-        "San Juan River #2",
-        "SAN JUAN RIVER #2"
+        "SAN JUAN RIVER #2",
+        "San Juan River #2"
       ]
     },
     {
@@ -110057,8 +110070,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "82191",
       "stocking_name_aliases": [
-        "SANDS LAKE",
-        "Sands Lake"
+        "Sands Lake",
+        "SANDS LAKE"
       ]
     },
     {
@@ -111656,8 +111669,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53644",
       "stocking_name_aliases": [
-        "SEVERANCE CITY POND",
-        "Severance City Pond"
+        "Severance City Pond",
+        "SEVERANCE CITY POND"
       ]
     },
     {
@@ -111965,8 +111978,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "56425",
       "stocking_name_aliases": [
-        "SEYMOUR RESERVOIR",
-        "Seymour Reservoir"
+        "Seymour Reservoir",
+        "SEYMOUR RESERVOIR"
       ]
     },
     {
@@ -113131,8 +113144,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52768",
       "stocking_name_aliases": [
-        "Sheldon Lake",
-        "SHELDON LAKE"
+        "SHELDON LAKE",
+        "Sheldon Lake"
       ]
     },
     {
@@ -114311,8 +114324,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79992",
       "stocking_name_aliases": [
-        "SKAGUAY RESERVOIR",
-        "Skaguay Reservoir"
+        "Skaguay Reservoir",
+        "SKAGUAY RESERVOIR"
       ]
     },
     {
@@ -115231,8 +115244,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53493",
       "stocking_name_aliases": [
-        "Sloans Lake",
-        "SLOANS LAKE"
+        "SLOANS LAKE",
+        "Sloans Lake"
       ]
     },
     {
@@ -116863,8 +116876,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "82228",
       "stocking_name_aliases": [
-        "Quail Lake",
-        "QUAIL LAKE"
+        "QUAIL LAKE",
+        "Quail Lake"
       ]
     },
     {
@@ -120653,8 +120666,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53532",
       "stocking_name_aliases": [
-        "Standley Lake",
-        "STANDLEY LAKE"
+        "STANDLEY LAKE",
+        "Standley Lake"
       ]
     },
     {
@@ -121818,8 +121831,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70425",
       "stocking_name_aliases": [
-        "SWEETWATER LAKE",
-        "Sweetwater Lake"
+        "Sweetwater Lake",
+        "SWEETWATER LAKE"
       ]
     },
     {
@@ -125155,8 +125168,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "60260",
       "stocking_name_aliases": [
-        "THORNTON GRAVEL LAKE #2",
-        "Thornton Gravel Lake #2"
+        "Thornton Gravel Lake #2",
+        "THORNTON GRAVEL LAKE #2"
       ]
     },
     {
@@ -127641,8 +127654,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81911",
       "stocking_name_aliases": [
-        "Trinidad Reservoir",
-        "TRINIDAD RESERVOIR"
+        "TRINIDAD RESERVOIR",
+        "Trinidad Reservoir"
       ]
     },
     {
@@ -129158,8 +129171,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "80010",
       "stocking_name_aliases": [
-        "Turquoise Lake",
-        "TURQUOISE LAKE"
+        "TURQUOISE LAKE",
+        "Turquoise Lake"
       ]
     },
     {
@@ -133416,8 +133429,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81656",
       "stocking_name_aliases": [
-        "Walsenburg Kids Pond",
-        "WALSENBURG KIDS POND"
+        "WALSENBURG KIDS POND",
+        "Walsenburg Kids Pond"
       ]
     },
     {
@@ -134849,8 +134862,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "93031",
       "stocking_name_aliases": [
-        "WEIR AND JOHNSON RESERVOIR",
-        "Weir and Johnson Reservoir"
+        "Weir and Johnson Reservoir",
+        "WEIR AND JOHNSON RESERVOIR"
       ]
     },
     {
@@ -137387,8 +137400,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70956",
       "stocking_name_aliases": [
-        "Willow Creek Reservoir",
-        "WILLOW CREEK RESERVOIR"
+        "WILLOW CREEK RESERVOIR",
+        "Willow Creek Reservoir"
       ]
     },
     {
@@ -139200,8 +139213,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "83128",
       "stocking_name_aliases": [
-        "WRIGHTS LAKE",
-        "Wrights Lake"
+        "Wrights Lake",
+        "WRIGHTS LAKE"
       ]
     },
     {

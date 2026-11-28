@@ -1,9 +1,79 @@
 {
-  "generated_at": "2026-11-21T20:32:43.030653+00:00",
+  "generated_at": "2026-11-28T21:31:51.959971+00:00",
   "status": "available",
   "source": "https://ndismaps.nrel.colostate.edu/FishingAtlas/IdentifyFishingPlacesDB.aspx",
   "note": "Current species are read from the official Colorado Fishing Atlas using key=<WATERCODE>&filename=tblMasterSpecies. Reviewed Atlas records without a WATERCODE are preserved separately.",
   "waters_with_species": [
+    {
+      "atlas_id": 638,
+      "watercode": "79675",
+      "name": "Prospect Lake",
+      "species": [
+        "Bass: Wiper",
+        "Carp: Common",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Perch: Saugeye",
+        "Perch: Walleye",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
+      ]
+    },
+    {
+      "atlas_id": 637,
+      "watercode": "79663",
+      "name": "Pike View Reservoir",
+      "species": [
+        "Bass: Largemouth",
+        "Catfish: Channel",
+        "Perch: Saugeye",
+        "Sunfish: Bluegill",
+        "Trout: Rainbow"
+      ]
+    },
+    {
+      "atlas_id": 153,
+      "watercode": "79651",
+      "name": "Palmer Lake",
+      "species": [
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
+      ]
+    },
+    {
+      "atlas_id": 163,
+      "watercode": "79601",
+      "name": "Monument Lake",
+      "species": [
+        "Bass: Largemouth",
+        "Catfish: Channel",
+        "Perch: Yellow",
+        "Pike: Northern",
+        "Sunfish: Bluegill",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
+      ]
+    },
+    {
+      "atlas_id": 77,
+      "watercode": "54255",
+      "name": "Carter Reservoir",
+      "species": [
+        "Bass: Largemouth",
+        "Perch: Walleye",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Cutbow",
+        "Trout: Lake",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat",
+        "Trout: Splake"
+      ]
+    },
     {
       "atlas_id": 507,
       "watercode": "53190",
@@ -496,64 +566,11 @@
       ]
     },
     {
-      "atlas_id": 638,
-      "watercode": "79675",
-      "name": "PROSPECT LAKE",
-      "species": [
-        "Bass: Wiper",
-        "Carp: Common",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Perch: Saugeye",
-        "Perch: Walleye",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
-      ]
-    },
-    {
       "atlas_id": 116,
       "watercode": "61058",
       "name": "PINE VALLEY RANCH LAKE",
       "species": [
         "Trout: Rainbow"
-      ]
-    },
-    {
-      "atlas_id": 637,
-      "watercode": "79663",
-      "name": "PIKE VIEW RESERVOIR",
-      "species": [
-        "Bass: Largemouth",
-        "Catfish: Channel",
-        "Perch: Saugeye",
-        "Sunfish: Bluegill",
-        "Trout: Rainbow"
-      ]
-    },
-    {
-      "atlas_id": 153,
-      "watercode": "79651",
-      "name": "PALMER LAKE",
-      "species": [
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
-      ]
-    },
-    {
-      "atlas_id": 163,
-      "watercode": "79601",
-      "name": "MONUMENT LAKE",
-      "species": [
-        "Bass: Largemouth",
-        "Catfish: Channel",
-        "Perch: Yellow",
-        "Pike: Northern",
-        "Sunfish: Bluegill",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
       ]
     },
     {
@@ -772,23 +789,6 @@
         "Crappie: Black",
         "Sunfish: Green",
         "Trout: Rainbow"
-      ]
-    },
-    {
-      "atlas_id": 77,
-      "watercode": "54255",
-      "name": "CARTER LAKE",
-      "species": [
-        "Bass: Largemouth",
-        "Perch: Walleye",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
-        "Trout: Cutbow",
-        "Trout: Lake",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat",
-        "Trout: Splake"
       ]
     },
     {
