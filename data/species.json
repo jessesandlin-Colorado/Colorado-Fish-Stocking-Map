@@ -1,9 +1,42 @@
 {
-  "generated_at": "2026-11-28T21:31:51.959971+00:00",
+  "generated_at": "2026-12-05T21:28:09.007041+00:00",
   "status": "available",
   "source": "https://ndismaps.nrel.colostate.edu/FishingAtlas/IdentifyFishingPlacesDB.aspx",
   "note": "Current species are read from the official Colorado Fishing Atlas using key=<WATERCODE>&filename=tblMasterSpecies. Reviewed Atlas records without a WATERCODE are preserved separately.",
   "waters_with_species": [
+    {
+      "atlas_id": 450,
+      "watercode": "55562",
+      "name": "Lon Hagler Reservoir",
+      "species": [
+        "Bass: Largemouth",
+        "Bass: Smallmouth",
+        "Carp: Common",
+        "Catfish: Channel",
+        "Crappie: Unspecified",
+        "Perch: Walleye",
+        "Perch: Yellow",
+        "Pike: Tiger Muskie",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Rainbow"
+      ]
+    },
+    {
+      "atlas_id": 399,
+      "watercode": "81771",
+      "name": "Eleven Mile Reservoir",
+      "species": [
+        "Carp: Common",
+        "Perch: Yellow",
+        "Pike: Northern",
+        "Salmon: Kokanee",
+        "Trout: Brown",
+        "Trout: Cutbow",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
+      ]
+    },
     {
       "atlas_id": 638,
       "watercode": "79675",
@@ -278,21 +311,6 @@
       ]
     },
     {
-      "atlas_id": 399,
-      "watercode": "81771",
-      "name": "ELEVEN MILE RES",
-      "species": [
-        "Carp: Common",
-        "Perch: Yellow",
-        "Pike: Northern",
-        "Salmon: Kokanee",
-        "Trout: Brown",
-        "Trout: Cutbow",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
-      ]
-    },
-    {
       "atlas_id": 235,
       "watercode": "58091",
       "name": "St. Vrain Sandpiper Pond",
@@ -364,24 +382,6 @@
         "Sunfish: Green",
         "Trout: Rainbow",
         "Trout: Snake River Cutthroat"
-      ]
-    },
-    {
-      "atlas_id": 450,
-      "watercode": "55562",
-      "name": "LON HAGLER RESERVOIR",
-      "species": [
-        "Bass: Largemouth",
-        "Bass: Smallmouth",
-        "Carp: Common",
-        "Catfish: Channel",
-        "Crappie: Unspecified",
-        "Perch: Walleye",
-        "Perch: Yellow",
-        "Pike: Tiger Muskie",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
-        "Trout: Rainbow"
       ]
     },
     {

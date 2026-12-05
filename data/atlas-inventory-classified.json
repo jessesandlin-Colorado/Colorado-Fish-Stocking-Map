@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:36:31.508613+00:00",
+  "generated_at": "2026-12-05T21:32:56.670350+00:00",
   "sources": {
     "atlas_inventory": "https://ndismaps.nrel.colostate.edu/arcgis/rest/services/FishingAtlas/FishingAtlas_Data/MapServer/2/query",
     "atlas_species": "https://ndismaps.nrel.colostate.edu/FishingAtlas/IdentifyFishingPlacesDB.aspx",
@@ -13,10 +13,10 @@
     "score": "0-100 transparent heuristic favoring official species, sportfish, public/access indicators, survey links, and family/access attributes; private indicators are penalized."
   },
   "summary": {
-    "generated_at": "2026-11-28T21:36:31.508613+00:00",
+    "generated_at": "2026-12-05T21:32:56.670350+00:00",
     "atlas_feature_records": 1287,
     "atlas_unique_watercodes": 1201,
-    "project_waters": 795,
+    "project_waters": 793,
     "project_unique_watercodes": 347,
     "atlas_watercodes_already_in_project": 345,
     "atlas_only_unique_watercodes": 856,
