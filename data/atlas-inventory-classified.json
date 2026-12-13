@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:32:56.670350+00:00",
+  "generated_at": "2026-12-13T05:28:46.991612+00:00",
   "sources": {
     "atlas_inventory": "https://ndismaps.nrel.colostate.edu/arcgis/rest/services/FishingAtlas/FishingAtlas_Data/MapServer/2/query",
     "atlas_species": "https://ndismaps.nrel.colostate.edu/FishingAtlas/IdentifyFishingPlacesDB.aspx",
@@ -13,10 +13,10 @@
     "score": "0-100 transparent heuristic favoring official species, sportfish, public/access indicators, survey links, and family/access attributes; private indicators are penalized."
   },
   "summary": {
-    "generated_at": "2026-12-05T21:32:56.670350+00:00",
+    "generated_at": "2026-12-13T05:28:46.991612+00:00",
     "atlas_feature_records": 1287,
     "atlas_unique_watercodes": 1201,
-    "project_waters": 793,
+    "project_waters": 791,
     "project_unique_watercodes": 347,
     "atlas_watercodes_already_in_project": 345,
     "atlas_only_unique_watercodes": 856,
@@ -46827,9 +46827,9 @@
       "recommendation": "import-high-priority",
       "stocking_status": "no-project-stocking-record-found",
       "display_name": "St. Vrain State Park",
-      "possible_existing_match_type": "exact-name",
-      "possible_existing_water": "St Vrain State Park",
-      "possible_existing_distance_miles": 0.161,
+      "possible_existing_match_type": "near-coordinate-possible-alias",
+      "possible_existing_water": "ST VRAIN STATE PARK PNDS",
+      "possible_existing_distance_miles": 0.224,
       "review_classification": "hold-likely-existing-water",
       "review_reason": "Likely alias or coordinate/name match to a water already in the project"
     },

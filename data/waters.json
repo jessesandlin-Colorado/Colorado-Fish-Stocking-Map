@@ -1,35 +1,35 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-05T21:28:09.007041+00:00",
+  "generated_at": "2026-12-13T05:23:32.614158+00:00",
   "source_url": "https://cpw.state.co.us/activities/fishing/fishing-awards-and-records/fish-stocking-report",
   "summary": {
-    "stocking_events": 9971,
-    "unique_atlas_ids": 21,
+    "stocking_events": 9975,
+    "unique_atlas_ids": 23,
     "matched_waters": 1193,
     "unmatched_events": 0,
-    "historical_events": 9971,
-    "new_historical_events": 2,
-    "latest_report_date": "2026-12-04",
-    "latest_report_events": 2,
-    "latest_report_unique_waters": 2,
+    "historical_events": 9975,
+    "new_historical_events": 4,
+    "latest_report_date": "2026-12-10",
+    "latest_report_events": 1,
+    "latest_report_unique_waters": 1,
     "waters_with_species": 372,
     "unique_species": 34,
-    "current_report_events": 23,
+    "current_report_events": 27,
     "archive_events": 9948,
-    "archive_events_matched": 8706,
+    "archive_events_matched": 8710,
     "stocking_history_waters": 594,
     "unmapped_stocking_waters": 97,
     "archive_unique_atlas_ids": 522,
-    "archive_only_waters_added": 352,
+    "archive_only_waters_added": 350,
     "archive_unresolved_waters": 149,
-    "archive_unmatched_names": 271,
+    "archive_unmatched_names": 269,
     "archive_ambiguous_names": 0,
     "archive_earliest_date": "2014-04-22",
     "archive_latest_date": "2026-06-26",
     "total_waters": 1290,
     "atlas_catalog_only_waters": 697,
     "atlas_aliases_merged": 148,
-    "watercode_aliases_consolidated": 200,
+    "watercode_aliases_consolidated": 198,
     "atlas_private_records_excluded": 11,
     "atlas_records_held": 0
   },
@@ -130,109 +130,6 @@
       "match_score": 0.98,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "58091"
-    },
-    {
-      "key": "atlas-233",
-      "atlas_id": 233,
-      "name": "St Vrain State Park",
-      "normalized_name": "st vrain state park",
-      "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=233",
-      "latest_report_date": "2025-12-19",
-      "stocking_dates": [
-        "2025-12-19",
-        "2024-11-08",
-        "2024-03-11",
-        "2023-03-17",
-        "2015-11-16"
-      ],
-      "stocking_events": [
-        {
-          "event_id": "cdb159fdc2198522b9d4978f",
-          "stocking_date": "2025-12-19",
-          "region": "northeast",
-          "water_name": "St. Vrain State Park Sandpiper",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "d89b0986dd63c56047b523ce",
-          "stocking_date": "2024-11-08",
-          "region": "northeast",
-          "water_name": "St Vrain State Park Sandpiper",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "5d39d5a687966167fb0a5dc1",
-          "stocking_date": "2024-03-11",
-          "region": "northeast",
-          "water_name": "St. Vrain State Park Bald Eagle",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "fdaa2564b725733b81c01c56",
-          "stocking_date": "2023-03-17",
-          "region": "northeast",
-          "water_name": "St. Vrain State Park Bald Eagle",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "3d789e05592394d600ff60b3",
-          "stocking_date": "2015-11-16",
-          "region": "northeast",
-          "water_name": "St Vrain State Park",
-          "source_kind": "archive"
-        }
-      ],
-      "current_event_count": 0,
-      "historical_event_count": 5,
-      "archive_event_count": 5,
-      "archive_first_date": "2015-11-16",
-      "archive_last_date": "2025-12-19",
-      "species": [
-        "Bass: Largemouth",
-        "Carp: Common",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
-        "Trout: Rainbow"
-      ],
-      "species_status": "available",
-      "atlas_species_metadata": {
-        "note": "Species enrichment is deferred until the water appears in a current report."
-      },
-      "canonical_name": "[Purposely Left Blank]",
-      "lat": 40.169248496453235,
-      "lng": -104.98354962567045,
-      "watercode": "58087",
-      "atlas_name": "[Purposely Left Blank]",
-      "alternate_name": "St. Vrain State Park Sandpiper",
-      "property_name": "St. Vrain State Park",
-      "county": "Weld",
-      "location_type": "Water Body",
-      "elevation_ft": 4834,
-      "boating": "Electric",
-      "access_ease": "Easy",
-      "fishing_pressure": "High",
-      "family_friendly": "Yes",
-      "rustic": "No",
-      "ice_fishing": "Yes",
-      "accessible_pier": "Yes",
-      "stocked_description": "Catchable trout and Warmwater",
-      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/StVrainStateParkPonds.pdf",
-      "driving_url": "https://www.google.com/maps/dir//40.1679,-104.9834",
-      "property_url": "https://cpw.state.co.us/placestogo/Parks/stvrain",
-      "gold_medal": false,
-      "special_opportunity": null,
-      "atlas_layer": 67,
-      "atlas_data_source": "cache-fresh",
-      "atlas_errors": [],
-      "match_method": "reviewed-name-alias",
-      "match_score": 0.98,
-      "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
-      "species_watercode": "58087",
-      "fishery_type": "Warmwater",
-      "stocking_status": "matched-to-fishing-atlas"
     },
     {
       "key": "atlas-214",
@@ -638,8 +535,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70374",
       "stocking_name_aliases": [
-        "SUNSET LAKE",
-        "Sunset Lake"
+        "Sunset Lake",
+        "SUNSET LAKE"
       ]
     },
     {
@@ -2361,6 +2258,7 @@
         "Perch: Saugeye",
         "Perch: Yellow",
         "Sunfish: Bluegill",
+        "Sunfish: Green",
         "Trout: Rainbow"
       ],
       "species_status": "available",
@@ -2397,7 +2295,7 @@
       "match_score": 1.0,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "58091",
-      "fishery_type": "Mixed coldwater/warmwater",
+      "fishery_type": "Warmwater",
       "stocking_status": "matched-to-fishing-atlas"
     },
     {
@@ -2406,10 +2304,8 @@
       "name": "St. Vrain State Park Sandpiper",
       "normalized_name": "st vrain state park sandpiper",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/index.html?app=FishingAtlas&keyword=fspot&value=231",
-      "latest_report_date": "2026-04-24",
+      "latest_report_date": "2024-03-05",
       "stocking_dates": [
-        "2026-04-24",
-        "2026-02-26",
         "2024-03-05",
         "2023-12-15",
         "2023-11-21",
@@ -2443,20 +2339,6 @@
         "2016-11-01"
       ],
       "stocking_events": [
-        {
-          "event_id": "fcbda80ce2e6d3033a2403c4",
-          "stocking_date": "2026-04-24",
-          "region": "northeast",
-          "water_name": "St. Vrain State Park - Sandpiper",
-          "source_kind": "archive"
-        },
-        {
-          "event_id": "29f9eef56979f7fa7b9c5964",
-          "stocking_date": "2026-02-26",
-          "region": "northeast",
-          "water_name": "St. Vrain State Park — Sandpiper",
-          "source_kind": "archive"
-        },
         {
           "event_id": "bda79fa9760ab80501e8dc5e",
           "stocking_date": "2024-03-05",
@@ -2676,10 +2558,10 @@
         }
       ],
       "current_event_count": 0,
-      "historical_event_count": 33,
-      "archive_event_count": 33,
+      "historical_event_count": 31,
+      "archive_event_count": 31,
       "archive_first_date": "2016-11-01",
-      "archive_last_date": "2026-04-24",
+      "archive_last_date": "2024-03-05",
       "species": [
         "Carp: Common",
         "Catfish: Channel",
@@ -2722,11 +2604,7 @@
       "match_method": "atlas-id",
       "match_score": 1.0,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
-      "species_watercode": "58087",
-      "stocking_name_aliases": [
-        "St. Vrain State Park - Sandpiper",
-        "St. Vrain State Park Sandpiper"
-      ]
+      "species_watercode": "58087"
     },
     {
       "key": "atlas-224",
@@ -5485,8 +5363,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "88369",
       "stocking_name_aliases": [
-        "Andrews Lake",
-        "ANDREWS LAKE"
+        "ANDREWS LAKE",
+        "Andrews Lake"
       ]
     },
     {
@@ -5808,8 +5686,9 @@
       "name": "Anticline Lake",
       "normalized_name": "anticline lake",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=540",
-      "latest_report_date": "2026-11-06",
+      "latest_report_date": "2026-12-04",
       "stocking_dates": [
+        "2026-12-04",
         "2026-11-06",
         "2026-05-15",
         "2026-04-10",
@@ -5887,8 +5766,8 @@
         "2015-05-05",
         "2015-03-24"
       ],
-      "current_event_count": 1,
-      "historical_event_count": 76,
+      "current_event_count": 2,
+      "historical_event_count": 77,
       "match_method": "atlas-id",
       "match_score": 1.0,
       "species": [
@@ -5935,6 +5814,12 @@
       "atlas_data_source": "network",
       "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-540-2026-12-04",
+          "stocking_date": "2026-12-04",
+          "water_name": "Anticline Lake",
+          "source_kind": "current-report"
+        },
         {
           "event_id": "current-540-2026-11-06",
           "stocking_date": "2026-11-06",
@@ -11234,8 +11119,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53772",
       "stocking_name_aliases": [
-        "BARKER RESERVOIR",
-        "Barker Reservoir"
+        "Barker Reservoir",
+        "BARKER RESERVOIR"
       ]
     },
     {
@@ -15247,8 +15132,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53936",
       "stocking_name_aliases": [
-        "Bellaire Lake",
-        "BELLAIRE LAKE"
+        "BELLAIRE LAKE",
+        "Bellaire Lake"
       ]
     },
     {
@@ -15560,8 +15445,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52427",
       "stocking_name_aliases": [
-        "Berkeley Lake",
-        "BERKELEY LAKE"
+        "BERKELEY LAKE",
+        "Berkeley Lake"
       ]
     },
     {
@@ -15771,8 +15656,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70431",
       "stocking_name_aliases": [
-        "BERRY CREEK POND",
-        "Berry Creek Pond"
+        "Berry Creek Pond",
+        "BERRY CREEK POND"
       ]
     },
     {
@@ -20888,8 +20773,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54107",
       "stocking_name_aliases": [
-        "Brighton City Park Lake",
-        "BRIGHTON CITY PARK LAKE"
+        "BRIGHTON CITY PARK LAKE",
+        "Brighton City Park Lake"
       ]
     },
     {
@@ -21818,8 +21703,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79409",
       "stocking_name_aliases": [
-        "Brush Hollow Reservoir",
-        "BRUSH HOLLOW RESERVOIR"
+        "BRUSH HOLLOW RESERVOIR",
+        "Brush Hollow Reservoir"
       ]
     },
     {
@@ -22383,8 +22268,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81492",
       "stocking_name_aliases": [
-        "BUENA VISTA KIDS POND",
-        "Buena Vista Kids Pond"
+        "Buena Vista Kids Pond",
+        "BUENA VISTA KIDS POND"
       ]
     },
     {
@@ -25913,8 +25798,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52925",
       "stocking_name_aliases": [
-        "CENTENNIAL LAKE",
-        "Centennial Lake"
+        "Centennial Lake",
+        "CENTENNIAL LAKE"
       ]
     },
     {
@@ -26193,8 +26078,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "57100",
       "stocking_name_aliases": [
-        "Centennial Park Lake",
-        "CENTENNIAL PARK LAKE"
+        "CENTENNIAL PARK LAKE",
+        "Centennial Park Lake"
       ]
     },
     {
@@ -26953,8 +26838,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54281",
       "stocking_name_aliases": [
-        "CHAMBERS LAKE",
-        "Chambers Lake"
+        "Chambers Lake",
+        "CHAMBERS LAKE"
       ]
     },
     {
@@ -28969,8 +28854,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "88991",
       "stocking_name_aliases": [
-        "CHIPETA LAKE",
-        "Chipeta Lake"
+        "Chipeta Lake",
+        "CHIPETA LAKE"
       ]
     },
     {
@@ -35459,8 +35344,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54508",
       "stocking_name_aliases": [
-        "COWDREY LAKE",
-        "Cowdrey Lake"
+        "Cowdrey Lake",
+        "COWDREY LAKE"
       ]
     },
     {
@@ -37750,8 +37635,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "82393",
       "stocking_name_aliases": [
-        "Daigre Reservoir",
-        "DAIGRE RESERVOIR"
+        "DAIGRE RESERVOIR",
+        "Daigre Reservoir"
       ]
     },
     {
@@ -42050,8 +41935,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "54673",
       "stocking_name_aliases": [
-        "Dowdy Lake",
-        "DOWDY LAKE"
+        "DOWDY LAKE",
+        "Dowdy Lake"
       ]
     },
     {
@@ -42434,8 +42319,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "50822",
       "stocking_name_aliases": [
-        "DRAGONFLY POND",
-        "Dragonfly Pond"
+        "Dragonfly Pond",
+        "DRAGONFLY POND"
       ]
     },
     {
@@ -47198,8 +47083,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81531",
       "stocking_name_aliases": [
-        "FAIRPLAY KIDS POND",
-        "Fairplay Kids Pond"
+        "Fairplay Kids Pond",
+        "FAIRPLAY KIDS POND"
       ]
     },
     {
@@ -47973,8 +47858,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "71926",
       "stocking_name_aliases": [
-        "FETCHER CITY POND",
-        "Fetcher City Pond"
+        "Fetcher City Pond",
+        "FETCHER CITY POND"
       ]
     },
     {
@@ -50226,8 +50111,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79853",
       "stocking_name_aliases": [
-        "FRANTZ LAKE",
-        "Frantz Lake"
+        "Frantz Lake",
+        "FRANTZ LAKE"
       ]
     },
     {
@@ -51047,8 +50932,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "65887",
       "stocking_name_aliases": [
-        "Fruita Red Rocks Lake",
-        "FRUITA RED ROCKS LAKE"
+        "FRUITA RED ROCKS LAKE",
+        "Fruita Red Rocks Lake"
       ]
     },
     {
@@ -52767,8 +52652,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52833",
       "stocking_name_aliases": [
-        "GLENMERE LAKE",
-        "Glenmere Lake"
+        "Glenmere Lake",
+        "GLENMERE LAKE"
       ]
     },
     {
@@ -56544,8 +56429,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "67151",
       "stocking_name_aliases": [
-        "HAHNS PEAK LAKE",
-        "Hahns Peak Lake"
+        "Hahns Peak Lake",
+        "HAHNS PEAK LAKE"
       ]
     },
     {
@@ -59279,8 +59164,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "61298",
       "stocking_name_aliases": [
-        "HINE LAKE",
-        "Hine Lake"
+        "Hine Lake",
+        "HINE LAKE"
       ]
     },
     {
@@ -60524,8 +60409,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79803",
       "stocking_name_aliases": [
-        "HORSESHOE RESERVOIR",
-        "Horseshoe Reservoir"
+        "Horseshoe Reservoir",
+        "HORSESHOE RESERVOIR"
       ]
     },
     {
@@ -61102,8 +60987,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "90578",
       "stocking_name_aliases": [
-        "Hotel Twin Lake",
-        "HOTEL TWIN LAKE"
+        "HOTEL TWIN LAKE",
+        "Hotel Twin Lake"
       ]
     },
     {
@@ -61373,8 +61258,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "74283",
       "stocking_name_aliases": [
-        "HUDSON TOWN POND",
-        "Hudson Town Pond"
+        "Hudson Town Pond",
+        "HUDSON TOWN POND"
       ]
     },
     {
@@ -64218,8 +64103,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "90720",
       "stocking_name_aliases": [
-        "Jackson Gulch Reservoir",
-        "JACKSON GULCH RESERVOIR"
+        "JACKSON GULCH RESERVOIR",
+        "Jackson Gulch Reservoir"
       ]
     },
     {
@@ -65202,8 +65087,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79815",
       "stocking_name_aliases": [
-        "Jefferson Lake",
-        "JEFFERSON LAKE"
+        "JEFFERSON LAKE",
+        "Jefferson Lake"
       ]
     },
     {
@@ -67555,8 +67440,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79550",
       "stocking_name_aliases": [
-        "Kinney Lake",
-        "KINNEY LAKE"
+        "KINNEY LAKE",
+        "Kinney Lake"
       ]
     },
     {
@@ -67767,8 +67652,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "90807",
       "stocking_name_aliases": [
-        "KISER SLOUGH RESERVOIR",
-        "Kiser Slough Reservoir"
+        "Kiser Slough Reservoir",
+        "KISER SLOUGH RESERVOIR"
       ]
     },
     {
@@ -74212,8 +74097,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "91075",
       "stocking_name_aliases": [
-        "LOST LAKE SLOUGH",
-        "Lost Lake Slough"
+        "Lost Lake Slough",
+        "LOST LAKE SLOUGH"
       ]
     },
     {
@@ -75955,8 +75840,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79839",
       "stocking_name_aliases": [
-        "MANITOU RESERVOIR",
-        "Manitou Reservoir"
+        "Manitou Reservoir",
+        "MANITOU RESERVOIR"
       ]
     },
     {
@@ -76551,8 +76436,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "68266",
       "stocking_name_aliases": [
-        "MAROON LAKE",
-        "Maroon Lake"
+        "Maroon Lake",
+        "MAROON LAKE"
       ]
     },
     {
@@ -77037,8 +76922,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79841",
       "stocking_name_aliases": [
-        "MARTIN LAKE",
-        "Martin Lake"
+        "Martin Lake",
+        "MARTIN LAKE"
       ]
     },
     {
@@ -77931,8 +77816,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "68406",
       "stocking_name_aliases": [
-        "Mckee Lake",
-        "McKEE LAKE"
+        "McKEE LAKE",
+        "Mckee Lake"
       ]
     },
     {
@@ -78251,8 +78136,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "94273",
       "stocking_name_aliases": [
-        "McPHEE RESERVOIR",
-        "McPhee Reservoir"
+        "McPhee Reservoir",
+        "McPHEE RESERVOIR"
       ]
     },
     {
@@ -83585,8 +83470,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79865",
       "stocking_name_aliases": [
-        "Monument Reservoir",
-        "MONUMENT RESERVOIR"
+        "MONUMENT RESERVOIR",
+        "Monument Reservoir"
       ]
     },
     {
@@ -86435,8 +86320,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79889",
       "stocking_name_aliases": [
-        "North Lake",
-        "NORTH LAKE"
+        "NORTH LAKE",
+        "North Lake"
       ]
     },
     {
@@ -87842,8 +87727,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "72657",
       "stocking_name_aliases": [
-        "Nottingham Lake",
-        "NOTTINGHAM LAKE"
+        "NOTTINGHAM LAKE",
+        "Nottingham Lake"
       ]
     },
     {
@@ -91391,8 +91276,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "73166",
       "stocking_name_aliases": [
-        "PARACHUTE POND",
-        "Parachute Pond"
+        "Parachute Pond",
+        "PARACHUTE POND"
       ]
     },
     {
@@ -91983,8 +91868,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "91671",
       "stocking_name_aliases": [
-        "PASTORIUS RESERVOIR",
-        "Pastorius Reservoir"
+        "Pastorius Reservoir",
+        "PASTORIUS RESERVOIR"
       ]
     },
     {
@@ -92254,8 +92139,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81506",
       "stocking_name_aliases": [
-        "Pathfinder Park Pond",
-        "PATHFINDER PARK POND"
+        "PATHFINDER PARK POND",
+        "Pathfinder Park Pond"
       ]
     },
     {
@@ -92625,8 +92510,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "94025",
       "stocking_name_aliases": [
-        "Pericles Pond",
-        "PERICLES POND"
+        "PERICLES POND",
+        "Pericles Pond"
       ]
     },
     {
@@ -97082,8 +96967,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81606",
       "stocking_name_aliases": [
-        "Pueblo City Park Lake",
-        "PUEBLO CITY PARK LAKE"
+        "PUEBLO CITY PARK LAKE",
+        "Pueblo City Park Lake"
       ]
     },
     {
@@ -98150,8 +98035,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "42262",
       "stocking_name_aliases": [
-        "QUARTZ CREEK",
-        "Quartz Creek"
+        "Quartz Creek",
+        "QUARTZ CREEK"
       ]
     },
     {
@@ -99388,8 +99273,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79942",
       "stocking_name_aliases": [
-        "RAMPART RESERVOIR",
-        "Rampart Reservoir"
+        "Rampart Reservoir",
+        "RAMPART RESERVOIR"
       ]
     },
     {
@@ -103237,8 +103122,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "61301",
       "stocking_name_aliases": [
-        "Riverside Park Lake",
-        "RIVERSIDE PARK LAKE"
+        "RIVERSIDE PARK LAKE",
+        "Riverside Park Lake"
       ]
     },
     {
@@ -107034,8 +106919,9 @@
       "name": "Runyon Lake",
       "normalized_name": "runyon lake",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=851",
-      "latest_report_date": "2026-11-13",
+      "latest_report_date": "2026-12-04",
       "stocking_dates": [
+        "2026-12-04",
         "2026-11-13",
         "2026-11-06",
         "2026-06-19",
@@ -107127,8 +107013,8 @@
         "2015-04-28",
         "2015-03-09"
       ],
-      "current_event_count": 2,
-      "historical_event_count": 90,
+      "current_event_count": 3,
+      "historical_event_count": 91,
       "match_method": "atlas-id",
       "match_score": 1.0,
       "species": [
@@ -107180,6 +107066,12 @@
       "atlas_data_source": "network",
       "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-851-2026-12-04",
+          "stocking_date": "2026-12-04",
+          "water_name": "Runyon Lake",
+          "source_kind": "current-report"
+        },
         {
           "event_id": "current-851-2026-11-13",
           "stocking_date": "2026-11-13",
@@ -111661,8 +111553,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53644",
       "stocking_name_aliases": [
-        "Severance City Pond",
-        "SEVERANCE CITY POND"
+        "SEVERANCE CITY POND",
+        "Severance City Pond"
       ]
     },
     {
@@ -112522,8 +112414,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "96548",
       "stocking_name_aliases": [
-        "Shavano Pond",
-        "SHAVANO POND"
+        "SHAVANO POND",
+        "Shavano Pond"
       ]
     },
     {
@@ -113136,8 +113028,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52768",
       "stocking_name_aliases": [
-        "Sheldon Lake",
-        "SHELDON LAKE"
+        "SHELDON LAKE",
+        "Sheldon Lake"
       ]
     },
     {
@@ -114316,8 +114208,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "79992",
       "stocking_name_aliases": [
-        "Skaguay Reservoir",
-        "SKAGUAY RESERVOIR"
+        "SKAGUAY RESERVOIR",
+        "Skaguay Reservoir"
       ]
     },
     {
@@ -114955,8 +114847,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70019",
       "stocking_name_aliases": [
-        "Sleepycat ponds",
-        "SLEEPYCAT PONDS"
+        "SLEEPYCAT PONDS",
+        "Sleepycat ponds"
       ]
     },
     {
@@ -115236,8 +115128,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53493",
       "stocking_name_aliases": [
-        "SLOANS LAKE",
-        "Sloans Lake"
+        "Sloans Lake",
+        "SLOANS LAKE"
       ]
     },
     {
@@ -115510,8 +115402,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "57807",
       "stocking_name_aliases": [
-        "SLOUGH POND",
-        "Slough Pond"
+        "Slough Pond",
+        "SLOUGH POND"
       ]
     },
     {
@@ -116868,8 +116760,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "82228",
       "stocking_name_aliases": [
-        "Quail Lake",
-        "QUAIL LAKE"
+        "QUAIL LAKE",
+        "Quail Lake"
       ]
     },
     {
@@ -119790,6 +119682,133 @@
       "public_catalog_classification": "import-public-confirmed"
     },
     {
+      "key": "atlas-233",
+      "atlas_id": 233,
+      "name": "St. Vrain State Park Sandpiper",
+      "normalized_name": "st vrain state park sandpiper",
+      "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=233",
+      "latest_report_date": "2026-12-10",
+      "stocking_dates": [
+        "2026-12-10",
+        "2026-04-24",
+        "2026-02-26",
+        "2025-12-19",
+        "2024-11-08",
+        "2024-03-11",
+        "2023-03-17",
+        "2015-11-16"
+      ],
+      "current_event_count": 1,
+      "historical_event_count": 8,
+      "match_method": "reviewed-name-alias",
+      "match_score": 0.98,
+      "species": [
+        "Carp: Common",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Rainbow"
+      ],
+      "species_status": "available",
+      "species_source_layer": 2,
+      "atlas_species_metadata": {
+        "fields_examined": [],
+        "detail_urls": [
+          "https://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=233"
+        ],
+        "errors": []
+      },
+      "lat": 40.169248496453235,
+      "lng": -104.98354962567045,
+      "watercode": "58087",
+      "atlas_name": "[Purposely Left Blank]",
+      "alternate_name": "St. Vrain State Park Sandpiper",
+      "property_name": "St. Vrain State Park",
+      "county": "Weld",
+      "location_type": "Water Body",
+      "elevation_ft": 4834,
+      "boating": "Electric",
+      "access_ease": "Easy",
+      "fishing_pressure": "High",
+      "family_friendly": "Yes",
+      "rustic": "No",
+      "ice_fishing": "Yes",
+      "accessible_pier": "Yes",
+      "stocked_description": "Catchable trout and Warmwater",
+      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/StVrainStateParkPonds.pdf",
+      "driving_url": "https://www.google.com/maps/dir//40.1679,-104.9834",
+      "property_url": "https://cpw.state.co.us/placestogo/Parks/stvrain",
+      "gold_medal": false,
+      "special_opportunity": null,
+      "atlas_layer": 67,
+      "atlas_data_source": "network",
+      "atlas_errors": [],
+      "stocking_events": [
+        {
+          "event_id": "current-233-2026-12-10",
+          "stocking_date": "2026-12-10",
+          "water_name": "St. Vrain State Park Sandpiper",
+          "source_kind": "current-report"
+        },
+        {
+          "event_id": "fcbda80ce2e6d3033a2403c4",
+          "stocking_date": "2026-04-24",
+          "region": "northeast",
+          "water_name": "St. Vrain State Park - Sandpiper",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "29f9eef56979f7fa7b9c5964",
+          "stocking_date": "2026-02-26",
+          "region": "northeast",
+          "water_name": "St. Vrain State Park — Sandpiper",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "cdb159fdc2198522b9d4978f",
+          "stocking_date": "2025-12-19",
+          "region": "northeast",
+          "water_name": "St. Vrain State Park Sandpiper",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "d89b0986dd63c56047b523ce",
+          "stocking_date": "2024-11-08",
+          "region": "northeast",
+          "water_name": "St Vrain State Park Sandpiper",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "5d39d5a687966167fb0a5dc1",
+          "stocking_date": "2024-03-11",
+          "region": "northeast",
+          "water_name": "St. Vrain State Park Bald Eagle",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "fdaa2564b725733b81c01c56",
+          "stocking_date": "2023-03-17",
+          "region": "northeast",
+          "water_name": "St. Vrain State Park Bald Eagle",
+          "source_kind": "archive"
+        },
+        {
+          "event_id": "3d789e05592394d600ff60b3",
+          "stocking_date": "2015-11-16",
+          "region": "northeast",
+          "water_name": "St Vrain State Park",
+          "source_kind": "archive"
+        }
+      ],
+      "archive_event_count": 7,
+      "archive_first_date": "2015-11-16",
+      "archive_last_date": "2026-04-24",
+      "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
+      "species_watercode": "58087"
+    },
+    {
       "key": "atlas-watercode-58089",
       "atlas_id": 235,
       "watercode": "58089",
@@ -121823,8 +121842,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70425",
       "stocking_name_aliases": [
-        "Sweetwater Lake",
-        "SWEETWATER LAKE"
+        "SWEETWATER LAKE",
+        "Sweetwater Lake"
       ]
     },
     {
@@ -124338,8 +124357,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "92534",
       "stocking_name_aliases": [
-        "TELLURIDE KIDS POND",
-        "Telluride Kids Pond"
+        "Telluride Kids Pond",
+        "TELLURIDE KIDS POND"
       ]
     },
     {
@@ -124810,8 +124829,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "52695",
       "stocking_name_aliases": [
-        "THOMAS RESERVOIR",
-        "Thomas Reservoir"
+        "Thomas Reservoir",
+        "THOMAS RESERVOIR"
       ]
     },
     {
@@ -125621,8 +125640,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "56691",
       "stocking_name_aliases": [
-        "Tiago Lake",
-        "TIAGO LAKE"
+        "TIAGO LAKE",
+        "Tiago Lake"
       ]
     },
     {
@@ -125864,8 +125883,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "96722",
       "stocking_name_aliases": [
-        "TINCUP POND",
-        "Tincup Pond"
+        "Tincup Pond",
+        "TINCUP POND"
       ]
     },
     {
@@ -127153,18 +127172,19 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81517",
       "stocking_name_aliases": [
-        "Trinidad Central Park Lake",
-        "TRINIDAD CENTRAL PARK LAKE"
+        "TRINIDAD CENTRAL PARK LAKE",
+        "Trinidad Central Park Lake"
       ]
     },
     {
       "key": "atlas-111",
       "atlas_id": 111,
-      "name": "TRINIDAD RESERVOIR",
+      "name": "Trinidad Reservoir",
       "normalized_name": "trinidad reservoir",
       "atlas_url": "http://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=111",
-      "latest_report_date": "2026-06-12",
+      "latest_report_date": "2026-12-04",
       "stocking_dates": [
+        "2026-12-04",
         "2026-06-12",
         "2026-04-03",
         "2025-12-05",
@@ -127219,7 +127239,65 @@
         "2015-05-26",
         "2015-05-11"
       ],
+      "current_event_count": 1,
+      "historical_event_count": 54,
+      "match_method": "atlas-id",
+      "match_score": 1.0,
+      "species": [
+        "Bass: Largemouth",
+        "Bass: Smallmouth",
+        "Bass: Wiper",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Perch: Saugeye",
+        "Perch: Walleye",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Trout: Brown",
+        "Trout: Cutbow",
+        "Trout: Rainbow"
+      ],
+      "species_status": "available",
+      "species_source_layer": 2,
+      "atlas_species_metadata": {
+        "fields_examined": [],
+        "detail_urls": [
+          "https://ndismaps.nrel.colostate.edu/fishingatlas/index.aspx?keyword=fspot&value=111"
+        ],
+        "errors": []
+      },
+      "lat": 37.13998334568189,
+      "lng": -104.56151009454065,
+      "watercode": "81911",
+      "atlas_name": "Trinidad Reservoir",
+      "alternate_name": "Trinidad Reservoir",
+      "property_name": "Trinidad Lake State Park",
+      "county": "Las Animas",
+      "location_type": "Water Body",
+      "elevation_ft": 6233,
+      "boating": "Motor boats",
+      "access_ease": "Easy",
+      "fishing_pressure": "Medium",
+      "family_friendly": "Yes",
+      "rustic": "No",
+      "ice_fishing": "Yes",
+      "accessible_pier": "No",
+      "stocked_description": "Catchable trout, Sub-catchables and Warmwater",
+      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/TrinidadReservoir.pdf",
+      "driving_url": "https://www.google.com/maps/dir//37.1505,-104.5584",
+      "property_url": "https://cpw.state.co.us/placestogo/parks/trinidadlake",
+      "gold_medal": false,
+      "special_opportunity": null,
+      "atlas_layer": 59,
+      "atlas_data_source": "network",
+      "atlas_errors": [],
       "stocking_events": [
+        {
+          "event_id": "current-111-2026-12-04",
+          "stocking_date": "2026-12-04",
+          "water_name": "Trinidad Reservoir",
+          "source_kind": "current-report"
+        },
         {
           "event_id": "2d8b26cc1bbe3b575074d371",
           "stocking_date": "2026-06-12",
@@ -127592,63 +127670,11 @@
           "source_kind": "archive"
         }
       ],
-      "current_event_count": 0,
-      "historical_event_count": 53,
       "archive_event_count": 53,
       "archive_first_date": "2015-05-11",
       "archive_last_date": "2026-06-12",
-      "species": [
-        "Bass: Largemouth",
-        "Bass: Smallmouth",
-        "Bass: Wiper",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Perch: Saugeye",
-        "Perch: Walleye",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Trout: Brown",
-        "Trout: Cutbow",
-        "Trout: Rainbow"
-      ],
-      "species_status": "available",
-      "atlas_species_metadata": {
-        "note": "Species enrichment is deferred until the water appears in a current report."
-      },
-      "canonical_name": "Trinidad Reservoir",
-      "lat": 37.13998334568189,
-      "lng": -104.56151009454065,
-      "watercode": "81911",
-      "atlas_name": "Trinidad Reservoir",
-      "alternate_name": "Trinidad Reservoir",
-      "property_name": "Trinidad Lake State Park",
-      "county": "Las Animas",
-      "location_type": "Water Body",
-      "elevation_ft": 6233,
-      "boating": "Motor boats",
-      "access_ease": "Easy",
-      "fishing_pressure": "Medium",
-      "family_friendly": "Yes",
-      "rustic": "No",
-      "ice_fishing": "Yes",
-      "accessible_pier": "No",
-      "stocked_description": "Catchable trout, Sub-catchables and Warmwater",
-      "survey_url": "https://cpw.state.co.us/thingstodo/Fishery%20Survey%20Summaries/TrinidadReservoir.pdf",
-      "driving_url": "https://www.google.com/maps/dir//37.1505,-104.5584",
-      "property_url": "https://cpw.state.co.us/placestogo/parks/trinidadlake",
-      "gold_medal": false,
-      "special_opportunity": null,
-      "atlas_layer": 59,
-      "atlas_data_source": "cache-fresh",
-      "atlas_errors": [],
-      "match_method": "atlas-id",
-      "match_score": 1.0,
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
-      "species_watercode": "81911",
-      "stocking_name_aliases": [
-        "Trinidad Reservoir",
-        "TRINIDAD RESERVOIR"
-      ]
+      "species_watercode": "81911"
     },
     {
       "key": "atlas-watercode-94108",
@@ -128516,8 +128542,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "92736",
       "stocking_name_aliases": [
-        "TUCKER PARK PONDS",
-        "Tucker Park Ponds"
+        "Tucker Park Ponds",
+        "TUCKER PARK PONDS"
       ]
     },
     {
@@ -130768,8 +130794,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "56831",
       "stocking_name_aliases": [
-        "URAD MINE LAKE",
-        "Urad Mine Lake"
+        "Urad Mine Lake",
+        "URAD MINE LAKE"
       ]
     },
     {
@@ -132886,8 +132912,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "56919",
       "stocking_name_aliases": [
-        "Wailers Pond",
-        "WAILERS POND"
+        "WAILERS POND",
+        "Wailers Pond"
       ]
     },
     {
@@ -133421,8 +133447,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "81656",
       "stocking_name_aliases": [
-        "Walsenburg Kids Pond",
-        "WALSENBURG KIDS POND"
+        "WALSENBURG KIDS POND",
+        "Walsenburg Kids Pond"
       ]
     },
     {
@@ -133872,8 +133898,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "92976",
       "stocking_name_aliases": [
-        "WARD CREEK RESERVOIR",
-        "Ward Creek Reservoir"
+        "Ward Creek Reservoir",
+        "WARD CREEK RESERVOIR"
       ]
     },
     {
@@ -134675,8 +134701,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53621",
       "stocking_name_aliases": [
-        "Webster Lake",
-        "WEBSTER LAKE"
+        "WEBSTER LAKE",
+        "Webster Lake"
       ]
     },
     {
@@ -134854,8 +134880,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "93031",
       "stocking_name_aliases": [
-        "WEIR AND JOHNSON RESERVOIR",
-        "Weir and Johnson Reservoir"
+        "Weir and Johnson Reservoir",
+        "WEIR AND JOHNSON RESERVOIR"
       ]
     },
     {
@@ -137392,8 +137418,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "70956",
       "stocking_name_aliases": [
-        "WILLOW CREEK RESERVOIR",
-        "Willow Creek Reservoir"
+        "Willow Creek Reservoir",
+        "WILLOW CREEK RESERVOIR"
       ]
     },
     {
@@ -138116,8 +138142,8 @@
       "species_data_source": "Colorado Fishing Atlas IdentifyFishingPlacesDB.aspx",
       "species_watercode": "53645",
       "stocking_name_aliases": [
-        "WINDSOR RESERVOIR",
-        "Windsor Reservoir"
+        "Windsor Reservoir",
+        "WINDSOR RESERVOIR"
       ]
     },
     {

@@ -1,9 +1,61 @@
 {
-  "generated_at": "2026-12-05T21:28:09.007041+00:00",
+  "generated_at": "2026-12-13T05:23:32.614158+00:00",
   "status": "available",
   "source": "https://ndismaps.nrel.colostate.edu/FishingAtlas/IdentifyFishingPlacesDB.aspx",
   "note": "Current species are read from the official Colorado Fishing Atlas using key=<WATERCODE>&filename=tblMasterSpecies. Reviewed Atlas records without a WATERCODE are preserved separately.",
   "waters_with_species": [
+    {
+      "atlas_id": 233,
+      "watercode": "58087",
+      "name": "St. Vrain State Park Sandpiper",
+      "species": [
+        "Carp: Common",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Rainbow"
+      ]
+    },
+    {
+      "atlas_id": 111,
+      "watercode": "81911",
+      "name": "Trinidad Reservoir",
+      "species": [
+        "Bass: Largemouth",
+        "Bass: Smallmouth",
+        "Bass: Wiper",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Perch: Saugeye",
+        "Perch: Walleye",
+        "Perch: Yellow",
+        "Sunfish: Bluegill",
+        "Trout: Brown",
+        "Trout: Cutbow",
+        "Trout: Rainbow"
+      ]
+    },
+    {
+      "atlas_id": 851,
+      "watercode": "79714",
+      "name": "Runyon Lake",
+      "species": [
+        "Bass: Largemouth",
+        "Bass: Smallmouth",
+        "Carp: Common",
+        "Catfish: Black Bullhead",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Perch: Saugeye",
+        "Perch: Walleye",
+        "Sunfish: Bluegill",
+        "Sunfish: Green",
+        "Trout: Cutbow",
+        "Trout: Rainbow"
+      ]
+    },
     {
       "atlas_id": 450,
       "watercode": "55562",
@@ -35,6 +87,20 @@
         "Trout: Cutbow",
         "Trout: Rainbow",
         "Trout: Snake River Cutthroat"
+      ]
+    },
+    {
+      "atlas_id": 540,
+      "watercode": "81238",
+      "name": "Anticline Lake",
+      "species": [
+        "Bass: Smallmouth",
+        "Catfish: Channel",
+        "Crappie: Black",
+        "Crappie: White",
+        "Sunfish: Bluegill",
+        "Trout: Cutbow",
+        "Trout: Rainbow"
       ]
     },
     {
@@ -138,25 +204,6 @@
         "Perch: Walleye",
         "Perch: Yellow",
         "Sunfish: Bluegill",
-        "Trout: Rainbow"
-      ]
-    },
-    {
-      "atlas_id": 851,
-      "watercode": "79714",
-      "name": "Runyon Lake",
-      "species": [
-        "Bass: Largemouth",
-        "Bass: Smallmouth",
-        "Carp: Common",
-        "Catfish: Black Bullhead",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Perch: Saugeye",
-        "Perch: Walleye",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
-        "Trout: Cutbow",
         "Trout: Rainbow"
       ]
     },
@@ -297,20 +344,6 @@
       ]
     },
     {
-      "atlas_id": 540,
-      "watercode": "81238",
-      "name": "Anticline Lake",
-      "species": [
-        "Bass: Smallmouth",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Crappie: White",
-        "Sunfish: Bluegill",
-        "Trout: Cutbow",
-        "Trout: Rainbow"
-      ]
-    },
-    {
       "atlas_id": 235,
       "watercode": "58091",
       "name": "St. Vrain Sandpiper Pond",
@@ -322,20 +355,6 @@
         "Perch: Saugeye",
         "Perch: Yellow",
         "Sunfish: Bluegill",
-        "Trout: Rainbow"
-      ]
-    },
-    {
-      "atlas_id": 233,
-      "watercode": "58087",
-      "name": "St Vrain State Park",
-      "species": [
-        "Carp: Common",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Sunfish: Green",
         "Trout: Rainbow"
       ]
     },
@@ -382,25 +401,6 @@
         "Sunfish: Green",
         "Trout: Rainbow",
         "Trout: Snake River Cutthroat"
-      ]
-    },
-    {
-      "atlas_id": 111,
-      "watercode": "81911",
-      "name": "TRINIDAD RESERVOIR",
-      "species": [
-        "Bass: Largemouth",
-        "Bass: Smallmouth",
-        "Bass: Wiper",
-        "Catfish: Channel",
-        "Crappie: Black",
-        "Perch: Saugeye",
-        "Perch: Walleye",
-        "Perch: Yellow",
-        "Sunfish: Bluegill",
-        "Trout: Brown",
-        "Trout: Cutbow",
-        "Trout: Rainbow"
       ]
     },
     {
