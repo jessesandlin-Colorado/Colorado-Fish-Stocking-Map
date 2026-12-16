@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:33:51.235860+00:00",
+  "generated_at": "2026-12-16T09:12:30.705611+00:00",
   "source": "Colorado Division of Water Resources HydroBase REST API",
   "source_url": "https://dwr.state.co.us/tools/stations",
   "summary": {
@@ -22,16 +22,12 @@
       "current": {
         "value": 141.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 252.0
-        },
         {
           "date": "2026-11-17",
           "value": 254.0
@@ -143,6 +139,10 @@
         {
           "date": "2026-12-14",
           "value": 144.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 142.0
         }
       ],
       "match": {
@@ -166,16 +166,12 @@
       "current": {
         "value": 69.9,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 94.2
-        },
         {
           "date": "2026-11-17",
           "value": 70.1
@@ -279,6 +275,10 @@
         {
           "date": "2026-12-14",
           "value": 70.6
+        },
+        {
+          "date": "2026-12-15",
+          "value": 69.6
         }
       ],
       "match": {
@@ -308,10 +308,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 570.0
-        },
         {
           "date": "2026-11-17",
           "value": 564.0
@@ -428,18 +424,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/PLACHACO"
       },
       "current": {
-        "value": 0.68,
+        "value": 0.48,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 4.97
-        },
         {
           "date": "2026-11-17",
           "value": 0.91
@@ -551,6 +543,10 @@
         {
           "date": "2026-12-14",
           "value": 6.35
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0.63
         }
       ],
       "match": {
@@ -574,7 +570,7 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T02:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
@@ -601,16 +597,12 @@
       "current": {
         "value": 80.2,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 90.7
-        },
         {
           "date": "2026-11-17",
           "value": 90.7
@@ -722,6 +714,10 @@
         {
           "date": "2026-12-14",
           "value": 80.4
+        },
+        {
+          "date": "2026-12-15",
+          "value": 80.3
         }
       ],
       "match": {
@@ -743,18 +739,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/ANIALPCO"
       },
       "current": {
-        "value": 516.0,
+        "value": 550.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T02:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 1240.0
-        },
         {
           "date": "2026-11-17",
           "value": 1200.0
@@ -866,6 +858,10 @@
         {
           "date": "2026-12-14",
           "value": 532.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 539.0
         }
       ],
       "match": {
@@ -887,18 +883,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/SANPAGCO"
       },
       "current": {
-        "value": 77.5,
+        "value": 123.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T01:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 302.0
-        },
         {
           "date": "2026-11-17",
           "value": 275.0
@@ -1010,6 +1002,10 @@
         {
           "date": "2026-12-14",
           "value": 101.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 102.0
         }
       ],
       "match": {
@@ -1031,18 +1027,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/CLAFTCCO"
       },
       "current": {
-        "value": 48.9,
+        "value": 43.6,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 46.9
-        },
         {
           "date": "2026-11-17",
           "value": 44.1
@@ -1154,6 +1146,10 @@
         {
           "date": "2026-12-14",
           "value": 65.2
+        },
+        {
+          "date": "2026-12-15",
+          "value": 50.5
         }
       ],
       "match": {
@@ -1175,18 +1171,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/RIFRGRCO"
       },
       "current": {
-        "value": 5.05,
+        "value": 5.24,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T02:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 4.72
-        },
         {
           "date": "2026-11-17",
           "value": 4.77
@@ -1298,6 +1290,10 @@
         {
           "date": "2026-12-14",
           "value": 5.05
+        },
+        {
+          "date": "2026-12-15",
+          "value": 5.11
         }
       ],
       "match": {
@@ -1319,18 +1315,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/CLAFTCCO"
       },
       "current": {
-        "value": 48.9,
+        "value": 43.6,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 46.9
-        },
         {
           "date": "2026-11-17",
           "value": 44.1
@@ -1442,6 +1434,10 @@
         {
           "date": "2026-12-14",
           "value": 65.2
+        },
+        {
+          "date": "2026-12-15",
+          "value": 50.5
         }
       ],
       "match": {
@@ -1471,10 +1467,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 46.0
-        },
         {
           "date": "2026-11-17",
           "value": 44.3
@@ -1525,16 +1517,12 @@
       "current": {
         "value": 141.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 252.0
-        },
         {
           "date": "2026-11-17",
           "value": 254.0
@@ -1646,6 +1634,10 @@
         {
           "date": "2026-12-14",
           "value": 144.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 142.0
         }
       ],
       "match": {
@@ -1675,10 +1667,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 570.0
-        },
         {
           "date": "2026-11-17",
           "value": 564.0
@@ -1795,18 +1783,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/BLUGRECO"
       },
       "current": {
-        "value": 152.0,
+        "value": 149.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T01:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 62.3
-        },
         {
           "date": "2026-11-17",
           "value": 58.7
@@ -1918,6 +1902,10 @@
         {
           "date": "2026-12-14",
           "value": 152.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 152.0
         }
       ],
       "match": {
@@ -1941,16 +1929,12 @@
       "current": {
         "value": 59.3,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 63.0
-        },
         {
           "date": "2026-11-17",
           "value": 63.0
@@ -2062,6 +2046,10 @@
         {
           "date": "2026-12-14",
           "value": 59.3
+        },
+        {
+          "date": "2026-12-15",
+          "value": 59.3
         }
       ],
       "match": {
@@ -2083,18 +2071,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/0903343A"
       },
       "current": {
-        "value": 0.95,
+        "value": 0.92,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T00:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 0.28
-        },
         {
           "date": "2026-11-17",
           "value": 0.22
@@ -2206,6 +2190,10 @@
         {
           "date": "2026-12-14",
           "value": 0.91
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0.94
         }
       ],
       "match": {
@@ -2229,16 +2217,12 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 11.7
-        },
         {
           "date": "2026-11-17",
           "value": 11.8
@@ -2364,10 +2348,6 @@
       },
       "trend": [
         {
-          "date": "2026-11-16",
-          "value": 16.2
-        },
-        {
           "date": "2026-11-17",
           "value": 15.5
         },
@@ -2486,18 +2466,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/LEFTHOCO"
       },
       "current": {
-        "value": 1.47,
+        "value": 1.75,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:10:00-07:00",
+        "measured_at": "2026-12-16T01:10:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 3.3
-        },
         {
           "date": "2026-11-17",
           "value": 2.55
@@ -2601,6 +2577,10 @@
         {
           "date": "2026-12-14",
           "value": 1.59
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1.43
         }
       ],
       "match": {
@@ -2622,18 +2602,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/PLAGRACO"
       },
       "current": {
-        "value": 90.4,
+        "value": 96.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 167.0
-        },
         {
           "date": "2026-11-17",
           "value": 165.0
@@ -2745,6 +2721,10 @@
         {
           "date": "2026-12-14",
           "value": 87.3
+        },
+        {
+          "date": "2026-12-15",
+          "value": 91.4
         }
       ],
       "match": {
@@ -2768,7 +2748,7 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
@@ -2795,7 +2775,7 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
@@ -2820,18 +2800,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/PLAGRACO"
       },
       "current": {
-        "value": 90.4,
+        "value": 96.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 167.0
-        },
         {
           "date": "2026-11-17",
           "value": 165.0
@@ -2943,6 +2919,10 @@
         {
           "date": "2026-12-14",
           "value": 87.3
+        },
+        {
+          "date": "2026-12-15",
+          "value": 91.4
         }
       ],
       "match": {
@@ -2966,16 +2946,12 @@
       "current": {
         "value": 2.65,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 2.64
-        },
         {
           "date": "2026-11-17",
           "value": 2.67
@@ -3087,6 +3063,10 @@
         {
           "date": "2026-12-14",
           "value": 2.85
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.8
         }
       ],
       "match": {
@@ -3110,16 +3090,12 @@
       "current": {
         "value": 2.65,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 2.64
-        },
         {
           "date": "2026-11-17",
           "value": 2.67
@@ -3231,6 +3207,10 @@
         {
           "date": "2026-12-14",
           "value": 2.85
+        },
+        {
+          "date": "2026-12-15",
+          "value": 2.8
         }
       ],
       "match": {
@@ -3254,7 +3234,7 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T01:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
@@ -3281,16 +3261,12 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 0.87
-        },
         {
           "date": "2026-11-17",
           "value": 0.85
@@ -3369,16 +3345,12 @@
       "current": {
         "value": 0.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 0.0
-        },
         {
           "date": "2026-11-17",
           "value": 0.0
@@ -3490,6 +3462,10 @@
         {
           "date": "2026-12-14",
           "value": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0.0
         }
       ],
       "match": {
@@ -3513,16 +3489,12 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 9.08
-        },
         {
           "date": "2026-11-17",
           "value": 9.82
@@ -3659,16 +3631,12 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 9.08
-        },
         {
           "date": "2026-11-17",
           "value": 9.82
@@ -3751,16 +3719,12 @@
       "current": {
         "value": 0.3,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 0.3
-        },
         {
           "date": "2026-11-17",
           "value": 0.26
@@ -3872,6 +3836,10 @@
         {
           "date": "2026-12-14",
           "value": 0.3
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0.3
         }
       ],
       "match": {
@@ -3895,16 +3863,12 @@
       "current": {
         "value": 5.54,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 7.79
-        },
         {
           "date": "2026-11-17",
           "value": 7.12
@@ -4016,6 +3980,10 @@
         {
           "date": "2026-12-14",
           "value": 5.54
+        },
+        {
+          "date": "2026-12-15",
+          "value": 5.54
         }
       ],
       "match": {
@@ -4037,18 +4005,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/BULLCRCO"
       },
       "current": {
-        "value": 3.85,
+        "value": 2.84,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 2.87
-        },
         {
           "date": "2026-11-17",
           "value": 2.72
@@ -4160,6 +4124,10 @@
         {
           "date": "2026-12-14",
           "value": 3.85
+        },
+        {
+          "date": "2026-12-15",
+          "value": 3.46
         }
       ],
       "match": {
@@ -4181,18 +4149,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/CANNEWCO"
       },
       "current": {
-        "value": 17.1,
+        "value": 18.7,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T01:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 55.4
-        },
         {
           "date": "2026-11-17",
           "value": 46.5
@@ -4304,6 +4268,10 @@
         {
           "date": "2026-12-14",
           "value": 16.7
+        },
+        {
+          "date": "2026-12-15",
+          "value": 18.2
         }
       ],
       "match": {
@@ -4352,18 +4320,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/COLGLECO"
       },
       "current": {
-        "value": 858.0,
+        "value": 1030.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 1070.0
-        },
         {
           "date": "2026-11-17",
           "value": 1050.0
@@ -4475,6 +4439,10 @@
         {
           "date": "2026-12-14",
           "value": 796.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 896.0
         }
       ],
       "match": {
@@ -4496,18 +4464,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/COLDOTCO"
       },
       "current": {
-        "value": 512.0,
+        "value": 564.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T01:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 476.0
-        },
         {
           "date": "2026-11-17",
           "value": 468.0
@@ -4619,6 +4583,10 @@
         {
           "date": "2026-12-14",
           "value": 522.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 865.0
         }
       ],
       "match": {
@@ -4648,10 +4616,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 12.7
-        },
         {
           "date": "2026-11-17",
           "value": 15.1
@@ -4740,18 +4704,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/CRYAVACO"
       },
       "current": {
-        "value": 62.5,
+        "value": 64.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T02:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 99.9
-        },
         {
           "date": "2026-11-17",
           "value": 101.0
@@ -4863,6 +4823,10 @@
         {
           "date": "2026-12-14",
           "value": 52.5
+        },
+        {
+          "date": "2026-12-15",
+          "value": 66.3
         }
       ],
       "match": {
@@ -4884,18 +4848,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/ELKNEWCO"
       },
       "current": {
-        "value": 31.3,
+        "value": 33.2,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 45.0
-        },
         {
           "date": "2026-11-17",
           "value": 44.0
@@ -5007,6 +4967,10 @@
         {
           "date": "2026-12-14",
           "value": 28.6
+        },
+        {
+          "date": "2026-12-15",
+          "value": 31.4
         }
       ],
       "match": {
@@ -5036,10 +5000,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 95.0
-        },
         {
           "date": "2026-11-17",
           "value": 90.7
@@ -5157,10 +5117,6 @@
       },
       "trend": [
         {
-          "date": "2026-11-16",
-          "value": 2.86
-        },
-        {
           "date": "2026-11-17",
           "value": 3.48
         },
@@ -5271,6 +5227,10 @@
         {
           "date": "2026-12-14",
           "value": 35.3
+        },
+        {
+          "date": "2026-12-15",
+          "value": 24.3
         }
       ],
       "match": {
@@ -5294,16 +5254,12 @@
       "current": {
         "value": 39.3,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 39.2
-        },
         {
           "date": "2026-11-17",
           "value": 39.4
@@ -5415,6 +5371,10 @@
         {
           "date": "2026-12-14",
           "value": 39.2
+        },
+        {
+          "date": "2026-12-15",
+          "value": 39.2
         }
       ],
       "match": {
@@ -5438,16 +5398,12 @@
       "current": {
         "value": 317.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 35.1
-        },
         {
           "date": "2026-11-17",
           "value": 38.0
@@ -5559,6 +5515,10 @@
         {
           "date": "2026-12-14",
           "value": 314.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 317.0
         }
       ],
       "match": {
@@ -5582,16 +5542,12 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 6.71
-        },
         {
           "date": "2026-11-17",
           "value": 6.94
@@ -5640,18 +5596,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/KANJUNCO"
       },
       "current": {
-        "value": 1.08,
+        "value": 0.42,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 8.69
-        },
         {
           "date": "2026-11-17",
           "value": 8.54
@@ -5763,6 +5715,10 @@
         {
           "date": "2026-12-14",
           "value": 2.59
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1.38
         }
       ],
       "match": {
@@ -5793,10 +5749,6 @@
       },
       "trend": [
         {
-          "date": "2026-11-16",
-          "value": 232.0
-        },
-        {
           "date": "2026-11-17",
           "value": 226.0
         }
@@ -5820,18 +5772,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/COLKRECO"
       },
       "current": {
-        "value": 391.0,
+        "value": 368.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 208.0
-        },
         {
           "date": "2026-11-17",
           "value": 197.0
@@ -5943,6 +5891,10 @@
         {
           "date": "2026-12-14",
           "value": 378.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 358.0
         }
       ],
       "match": {
@@ -5966,16 +5918,12 @@
       "current": {
         "value": 0.0,
         "units": "CFS",
-        "measured_at": "2026-12-14T23:45:00-07:00",
+        "measured_at": "2026-12-15T23:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 0.0
-        },
         {
           "date": "2026-11-17",
           "value": 0.0
@@ -6086,6 +6034,10 @@
         },
         {
           "date": "2026-12-14",
+          "value": 0.0
+        },
+        {
+          "date": "2026-12-15",
           "value": 0.0
         }
       ],
@@ -6110,16 +6062,12 @@
       "current": {
         "value": 0.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-15T14:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 0.0
-        },
         {
           "date": "2026-11-17",
           "value": 0.0
@@ -6231,6 +6179,10 @@
         {
           "date": "2026-12-14",
           "value": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 0.0
         }
       ],
       "match": {
@@ -6252,18 +6204,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/ROAGLECO"
       },
       "current": {
-        "value": 359.0,
+        "value": 420.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 505.0
-        },
         {
           "date": "2026-11-17",
           "value": 494.0
@@ -6375,6 +6323,10 @@
         {
           "date": "2026-12-14",
           "value": 313.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 373.0
         }
       ],
       "match": {
@@ -6396,18 +6348,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/ROAEMMCO"
       },
       "current": {
-        "value": 178.0,
+        "value": 207.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 240.0
-        },
         {
           "date": "2026-11-17",
           "value": 242.0
@@ -6519,6 +6467,10 @@
         {
           "date": "2026-12-14",
           "value": 172.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 190.0
         }
       ],
       "match": {
@@ -6542,7 +6494,7 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T02:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
@@ -6575,10 +6527,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 213.0
-        },
         {
           "date": "2026-11-17",
           "value": 209.0
@@ -6691,18 +6639,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/WSDRAVCO"
       },
       "current": {
-        "value": 2.53,
+        "value": 3.51,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 1.22
-        },
         {
           "date": "2026-11-17",
           "value": 1.08
@@ -6814,6 +6758,10 @@
         {
           "date": "2026-12-14",
           "value": 1.64
+        },
+        {
+          "date": "2026-12-15",
+          "value": 4.06
         }
       ],
       "match": {
@@ -6837,16 +6785,12 @@
       "current": {
         "value": 1.89,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 2.24
-        },
         {
           "date": "2026-11-17",
           "value": 2.35
@@ -6958,6 +6902,10 @@
         {
           "date": "2026-12-14",
           "value": 1.93
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1.91
         }
       ],
       "match": {
@@ -6988,10 +6936,6 @@
       },
       "trend": [
         {
-          "date": "2026-11-16",
-          "value": 9.28
-        },
-        {
           "date": "2026-11-17",
           "value": 9.67
         },
@@ -7019,18 +6963,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/ERIRGRCO"
       },
       "current": {
-        "value": 11.9,
+        "value": 14.8,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 13.6
-        },
         {
           "date": "2026-11-17",
           "value": 13.8
@@ -7142,6 +7082,10 @@
         {
           "date": "2026-12-14",
           "value": 11.8
+        },
+        {
+          "date": "2026-12-15",
+          "value": 12.9
         }
       ],
       "match": {
@@ -7165,16 +7109,12 @@
       "current": {
         "value": 1.26,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 1.37
-        },
         {
           "date": "2026-11-17",
           "value": 1.38
@@ -7286,6 +7226,10 @@
         {
           "date": "2026-12-14",
           "value": 1.19
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1.18
         }
       ],
       "match": {
@@ -7334,18 +7278,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/ARKGRNCO"
       },
       "current": {
-        "value": 306.0,
+        "value": 224.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 71.8
-        },
         {
           "date": "2026-11-17",
           "value": 72.2
@@ -7457,6 +7397,10 @@
         {
           "date": "2026-12-14",
           "value": 333.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 303.0
         }
       ],
       "match": {
@@ -7532,18 +7476,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/HURREDCO"
       },
       "current": {
-        "value": 24.9,
+        "value": 31.8,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 33.8
-        },
         {
           "date": "2026-11-17",
           "value": 32.2
@@ -7655,6 +7595,10 @@
         {
           "date": "2026-12-14",
           "value": 25.7
+        },
+        {
+          "date": "2026-12-15",
+          "value": 26.7
         }
       ],
       "match": {
@@ -7684,10 +7628,6 @@
         "review_status": "Ssn"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 9.71
-        },
         {
           "date": "2026-11-17",
           "value": 10.3
@@ -7792,16 +7732,12 @@
       "current": {
         "value": 78.6,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 114.0
-        },
         {
           "date": "2026-11-17",
           "value": 114.0
@@ -7913,6 +7849,10 @@
         {
           "date": "2026-12-14",
           "value": 80.5
+        },
+        {
+          "date": "2026-12-15",
+          "value": 79.2
         }
       ],
       "match": {
@@ -8023,10 +7963,6 @@
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 32.6
-        },
         {
           "date": "2026-11-17",
           "value": 31.7
@@ -8168,10 +8104,6 @@
       },
       "trend": [
         {
-          "date": "2026-11-16",
-          "value": 102.0
-        },
-        {
           "date": "2026-11-17",
           "value": 99.2
         },
@@ -8259,10 +8191,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 95.9
-        },
         {
           "date": "2026-11-17",
           "value": 98.4
@@ -8359,10 +8287,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 30.4
-        },
         {
           "date": "2026-11-17",
           "value": 30.4
@@ -8467,18 +8391,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/CONMOGCO"
       },
       "current": {
-        "value": 34.6,
+        "value": 70.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 446.0
-        },
         {
           "date": "2026-11-17",
           "value": 437.0
@@ -8590,6 +8510,10 @@
         {
           "date": "2026-12-14",
           "value": 67.5
+        },
+        {
+          "date": "2026-12-15",
+          "value": 51.7
         }
       ],
       "match": {
@@ -8613,16 +8537,12 @@
       "current": {
         "value": 7.03,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 187.0
-        },
         {
           "date": "2026-11-17",
           "value": 188.0
@@ -8734,6 +8654,10 @@
         {
           "date": "2026-12-14",
           "value": 7.87
+        },
+        {
+          "date": "2026-12-15",
+          "value": 7.51
         }
       ],
       "match": {
@@ -8755,18 +8679,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/GUNDELCO"
       },
       "current": {
-        "value": 442.0,
+        "value": 469.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 448.0
-        },
         {
           "date": "2026-11-17",
           "value": 435.0
@@ -8878,6 +8798,10 @@
         {
           "date": "2026-12-14",
           "value": 345.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 409.0
         }
       ],
       "match": {
@@ -8907,10 +8831,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 299.0
-        },
         {
           "date": "2026-11-17",
           "value": 292.0
@@ -9050,18 +8970,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/RIODELCO"
       },
       "current": {
-        "value": 523.0,
+        "value": 636.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 1170.0
-        },
         {
           "date": "2026-11-17",
           "value": 1120.0
@@ -9173,6 +9089,10 @@
         {
           "date": "2026-12-14",
           "value": 530.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 582.0
         }
       ],
       "match": {
@@ -9194,18 +9114,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/RIOWAGCO"
       },
       "current": {
-        "value": 226.0,
+        "value": 252.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 539.0
-        },
         {
           "date": "2026-11-17",
           "value": 519.0
@@ -9317,6 +9233,10 @@
         {
           "date": "2026-12-14",
           "value": 190.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 233.0
         }
       ],
       "match": {
@@ -9338,18 +9258,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/TAYBERCO"
       },
       "current": {
-        "value": 59.5,
+        "value": 58.4,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T01:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 59.9
-        },
         {
           "date": "2026-11-17",
           "value": 60.2
@@ -9461,6 +9377,10 @@
         {
           "date": "2026-12-14",
           "value": 58.5
+        },
+        {
+          "date": "2026-12-15",
+          "value": 58.7
         }
       ],
       "match": {
@@ -9482,18 +9402,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/TOMGUNCO"
       },
       "current": {
-        "value": 94.7,
+        "value": 89.4,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 126.0
-        },
         {
           "date": "2026-11-17",
           "value": 121.0
@@ -9605,6 +9521,10 @@
         {
           "date": "2026-12-14",
           "value": 76.9
+        },
+        {
+          "date": "2026-12-15",
+          "value": 79.7
         }
       ],
       "match": {
@@ -9626,18 +9546,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/LAJCAPCO"
       },
       "current": {
-        "value": 15.0,
+        "value": 23.4,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:15:00-07:00",
+        "measured_at": "2026-12-16T01:15:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ice"
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 22.7
-        },
         {
           "date": "2026-11-17",
           "value": 21.4
@@ -9749,6 +9665,10 @@
         {
           "date": "2026-12-14",
           "value": 10.4
+        },
+        {
+          "date": "2026-12-15",
+          "value": 18.2
         }
       ],
       "match": {
@@ -9770,18 +9690,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/DOLBMCCO"
       },
       "current": {
-        "value": 5.4,
+        "value": 5.04,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:45:00-07:00",
+        "measured_at": "2026-12-16T01:45:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 5.4
-        },
         {
           "date": "2026-11-17",
           "value": 5.41
@@ -9893,6 +9809,10 @@
         {
           "date": "2026-12-14",
           "value": 5.43
+        },
+        {
+          "date": "2026-12-15",
+          "value": 5.22
         }
       ],
       "match": {
@@ -9922,10 +9842,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 60.9
-        },
         {
           "date": "2026-11-17",
           "value": 59.8
@@ -9962,18 +9878,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/SMGPLACO"
       },
       "current": {
-        "value": 96.7,
+        "value": 111.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:05:00-07:00",
+        "measured_at": "2026-12-16T01:05:00-07:00",
         "parameter": "DISCHRG",
         "flag": "U",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 215.0
-        },
         {
           "date": "2026-11-17",
           "value": 212.0
@@ -10085,6 +9997,10 @@
         {
           "date": "2026-12-14",
           "value": 95.7
+        },
+        {
+          "date": "2026-12-15",
+          "value": 103.0
         }
       ],
       "match": {
@@ -10108,7 +10024,7 @@
       "current": {
         "value": null,
         "units": "CFS",
-        "measured_at": "2026-12-15T12:00:00-07:00",
+        "measured_at": "2026-12-16T02:00:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": "Ssn"
@@ -10141,10 +10057,6 @@
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 78.6
-        },
         {
           "date": "2026-11-17",
           "value": 74.2
@@ -10221,18 +10133,14 @@
         "official_url": "https://dwr.state.co.us/Tools/Stations/WHIBUFCO"
       },
       "current": {
-        "value": 220.0,
+        "value": 230.0,
         "units": "CFS",
-        "measured_at": "2026-12-15T11:30:00-07:00",
+        "measured_at": "2026-12-16T01:30:00-07:00",
         "parameter": "DISCHRG",
         "flag": "O",
         "review_status": null
       },
       "trend": [
-        {
-          "date": "2026-11-16",
-          "value": 233.0
-        },
         {
           "date": "2026-11-17",
           "value": 234.0
@@ -10344,6 +10252,10 @@
         {
           "date": "2026-12-14",
           "value": 178.0
+        },
+        {
+          "date": "2026-12-15",
+          "value": 217.0
         }
       ],
       "match": {
