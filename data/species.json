@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:23:32.614158+00:00",
+  "generated_at": "2026-12-19T17:51:05.076663+00:00",
   "status": "available",
   "source": "https://ndismaps.nrel.colostate.edu/FishingAtlas/IdentifyFishingPlacesDB.aspx",
   "note": "Current species are read from the official Colorado Fishing Atlas using key=<WATERCODE>&filename=tblMasterSpecies. Reviewed Atlas records without a WATERCODE are preserved separately.",
@@ -16,6 +16,21 @@
         "Sunfish: Bluegill",
         "Sunfish: Green",
         "Trout: Rainbow"
+      ]
+    },
+    {
+      "atlas_id": 399,
+      "watercode": "81771",
+      "name": "Eleven Mile Reservoir",
+      "species": [
+        "Carp: Common",
+        "Perch: Yellow",
+        "Pike: Northern",
+        "Salmon: Kokanee",
+        "Trout: Brown",
+        "Trout: Cutbow",
+        "Trout: Rainbow",
+        "Trout: Snake River Cutthroat"
       ]
     },
     {
@@ -72,21 +87,6 @@
         "Sunfish: Bluegill",
         "Sunfish: Green",
         "Trout: Rainbow"
-      ]
-    },
-    {
-      "atlas_id": 399,
-      "watercode": "81771",
-      "name": "Eleven Mile Reservoir",
-      "species": [
-        "Carp: Common",
-        "Perch: Yellow",
-        "Pike: Northern",
-        "Salmon: Kokanee",
-        "Trout: Brown",
-        "Trout: Cutbow",
-        "Trout: Rainbow",
-        "Trout: Snake River Cutthroat"
       ]
     },
     {

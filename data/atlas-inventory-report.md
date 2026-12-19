@@ -1,6 +1,6 @@
 # Colorado Fishing Atlas inventory comparison
 
-Generated: 2026-12-13T05:28:46.991612+00:00
+Generated: 2026-12-19T17:55:56.975923+00:00
 
 ## Executive summary
 
